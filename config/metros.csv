@@ -1,0 +1,65 @@
+cbsa,short,label,area,area_label,type
+35620,new_york,New York,new_york,New York,Legacy
+31080,los_angeles,Los Angeles,los_angeles,Los Angeles-Riverside,West
+16980,chicago,Chicago,chicago,Chicago,Legacy
+19100,dallas,Dallas-Fort Worth,dallas,Dallas-Fort Worth,Sun Belt
+26420,houston,Houston,houston,Houston,Sun Belt
+47900,washington,Washington,washington,Washington,Legacy
+12060,atlanta,Atlanta,atlanta,Atlanta,Sun Belt
+37980,philadelphia,Philadelphia,philadelphia,Philadelphia,Legacy
+33100,miami,Miami,miami,Miami,Sun Belt
+14460,boston,Boston,boston,Boston,Legacy
+41860,san_francisco,San Francisco,san_francisco,San Francisco-San Jose,West
+38060,phoenix,Phoenix,phoenix,Phoenix,Sun Belt
+42660,seattle,Seattle,seattle,Seattle,West
+33460,minneapolis,Minneapolis-St. Paul,minneapolis,Minneapolis-St. Paul,Legacy
+40140,riverside,Riverside-San Bernardino,los_angeles,Los Angeles-Riverside,West
+19740,denver,Denver,denver,Denver,Sun Belt
+45300,tampa,Tampa,tampa,Tampa,Sun Belt
+41740,san_diego,San Diego,san_diego,San Diego,West
+36740,orlando,Orlando,orlando,Orlando,Sun Belt
+16740,charlotte,Charlotte,charlotte,Charlotte,Other large areas
+41180,st_louis,St. Louis,st_louis,St. Louis,Other large areas
+12580,baltimore,Baltimore,baltimore,Baltimore,Legacy
+12420,austin,Austin,austin,Austin,Other large areas
+38900,portland,Portland,portland,Portland,Other large areas
+38300,pittsburgh,Pittsburgh,pittsburgh,Pittsburgh,Other large areas
+26900,indianapolis,Indianapolis,indianapolis,Indianapolis,Other large areas
+34980,nashville,Nashville,nashville,Nashville,Other large areas
+41700,san_antonio,San Antonio,san_antonio,San Antonio,Other large areas
+41940,san_jose,San Jose,san_francisco,San Francisco-San Jose,West
+18140,columbus,Columbus,columbus,Columbus,Other large areas
+29820,las_vegas,Las Vegas,las_vegas,Las Vegas,Other large areas
+28140,kansas_city,Kansas City,kansas_city,Kansas City,Other large areas
+17140,cincinnati,Cincinnati,cincinnati,Cincinnati,Other large areas
+40900,sacramento,Sacramento,sacramento,Sacramento,Other large areas
+17410,cleveland,Cleveland,cleveland,Cleveland,Other large areas
+33340,milwaukee,Milwaukee,milwaukee,Milwaukee,Other large areas
+41620,salt_lake_city,Salt Lake City,salt_lake_city,Salt Lake City,Other large areas
+39580,raleigh,Raleigh,raleigh,Raleigh-Durham,Other large areas
+27260,jacksonville,Jacksonville,jacksonville,Jacksonville,Other large areas
+47260,virginia_beach,Virginia Beach,virginia_beach,Virginia Beach,Other large areas
+39300,providence,Providence,providence,Providence,Other large areas
+40060,richmond,Richmond,richmond,Richmond,Other large areas
+31140,louisville,Louisville,louisville,Louisville,Other large areas
+36420,oklahoma_city,Oklahoma City,oklahoma_city,Oklahoma City,Other large areas
+32820,memphis,Memphis,memphis,Memphis,Other large areas
+13820,birmingham,Birmingham,birmingham,Birmingham,Other large areas
+15380,buffalo,Buffalo,buffalo,Buffalo,Other large areas
+36540,omaha,Omaha,omaha,Omaha,Other large areas
+40380,rochester,Rochester,rochester,Rochester,Other large areas
+20500,durham,Durham,raleigh,Raleigh-Durham,Other large areas
+49340,worcester,Worcester,boston,Boston,Legacy
+10420,akron,Akron,cleveland,Cleveland,Other large areas
+37100,oxnard,Oxnard-Ventura,los_angeles,Los Angeles-Riverside,West
+39340,provo,Provo,salt_lake_city,Salt Lake City,Other large areas
+28880,poughkeepsie,Poughkeepsie-Newburgh,new_york,New York,Legacy
+36260,ogden,Ogden,salt_lake_city,Salt Lake City,Other large areas
+45940,trenton,Trenton,new_york,New York,Legacy
+31700,manchester,Manchester,boston,Boston,Legacy
+41420,salem,Salem,portland,Portland,Other large areas
+14500,boulder,Boulder,denver,Denver,Sun Belt
+46700,vallejo,Vallejo,san_francisco,San Francisco-San Jose,West
+36500,olympia,Olympia,seattle,Seattle,West
+24540,greeley,Greeley,denver,Denver,Sun Belt
+23580,gainesville,Gainesville,atlanta,Atlanta,Sun Belt

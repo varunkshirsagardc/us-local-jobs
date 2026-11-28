@@ -1,0 +1,545 @@
+area,cty,ctyname,st,cz_name,tracts,status,area_label
+atlanta,13013,"Barrow County, GA",ga,"Gainesville city, GA",18,official,Atlanta
+atlanta,13015,"Bartow County, GA",ga,"Dalton, GA",28,official,Atlanta
+atlanta,13035,"Butts County, GA",ga,"Atlanta city, GA",5,official,Atlanta
+atlanta,13045,"Carroll County, GA",ga,"Anniston--Oxford, AL",28,official,Atlanta
+atlanta,13057,"Cherokee County, GA",ga,"Woodstock city, GA",56,official,Atlanta
+atlanta,13063,"Clayton County, GA",ga,"Atlanta city, GA",70,official,Atlanta
+atlanta,13067,"Cobb County, GA",ga,"Atlanta city, GA",186,official,Atlanta
+atlanta,13077,"Coweta County, GA",ga,"Columbus, GA--AL",27,official,Atlanta
+atlanta,13085,"Dawson County, GA",ga,"Gainesville city, GA",7,official,Atlanta
+atlanta,13089,"DeKalb County, GA",ga,"Atlanta city, GA",203,official,Atlanta
+atlanta,13097,"Douglas County, GA",ga,"Atlanta city, GA",31,official,Atlanta
+atlanta,13113,"Fayette County, GA",ga,"Atlanta city, GA",24,official,Atlanta
+atlanta,13117,"Forsyth County, GA",ga,"Gainesville city, GA",48,official,Atlanta
+atlanta,13121,"Fulton County, GA",ga,"Atlanta city, GA",327,official,Atlanta
+atlanta,13135,"Gwinnett County, GA",ga,"Gainesville city, GA",220,official,Atlanta
+atlanta,13139,"Hall County, GA",ga,"Gainesville city, GA",50,official,Atlanta
+atlanta,13143,"Haralson County, GA",ga,"Anniston--Oxford, AL",8,official,Atlanta
+atlanta,13149,"Heard County, GA",ga,"Anniston--Oxford, AL",3,official,Atlanta
+atlanta,13151,"Henry County, GA",ga,"Atlanta city, GA",59,official,Atlanta
+atlanta,13159,"Jasper County, GA",ga,"Atlanta city, GA",5,official,Atlanta
+atlanta,13187,"Lumpkin County, GA",ga,"Gainesville city, GA",8,official,Atlanta
+atlanta,13199,"Meriwether County, GA",ga,"Columbus, GA--AL",7,official,Atlanta
+atlanta,13211,"Morgan County, GA",ga,"Milledgeville, GA",6,official,Atlanta
+atlanta,13217,"Newton County, GA",ga,"Atlanta city, GA",22,official,Atlanta
+atlanta,13223,"Paulding County, GA",ga,"Atlanta city, GA",33,official,Atlanta
+atlanta,13227,"Pickens County, GA",ga,"Woodstock city, GA",9,official,Atlanta
+atlanta,13231,"Pike County, GA",ga,"Atlanta city, GA",5,official,Atlanta
+atlanta,13247,"Rockdale County, GA",ga,"Atlanta city, GA",24,official,Atlanta
+atlanta,13255,"Spalding County, GA",ga,"Atlanta city, GA",17,official,Atlanta
+atlanta,13297,"Walton County, GA",ga,"Gainesville city, GA",20,official,Atlanta
+atlanta,13011,"Banks County, GA",ga,"Gainesville city, GA",4,added,Atlanta
+atlanta,13111,"Fannin County, GA",ga,"Woodstock city, GA",5,added,Atlanta
+atlanta,13123,"Gilmer County, GA",ga,"Woodstock city, GA",8,added,Atlanta
+atlanta,13137,"Habersham County, GA",ga,"Gainesville city, GA",11,added,Atlanta
+atlanta,13157,"Jackson County, GA",ga,"Gainesville city, GA",17,added,Atlanta
+atlanta,13171,"Lamar County, GA",ga,"Atlanta city, GA",4,added,Atlanta
+atlanta,13257,"Stephens County, GA",ga,"Gainesville city, GA",8,added,Atlanta
+atlanta,13293,"Upson County, GA",ga,"Atlanta city, GA",8,added,Atlanta
+atlanta,13311,"White County, GA",ga,"Gainesville city, GA",9,added,Atlanta
+austin,48021,"Bastrop County, TX",tx,"Austin, TX",21,official,Austin
+austin,48055,"Caldwell County, TX",tx,"Austin, TX",11,official,Austin
+austin,48209,"Hays County, TX",tx,"Austin, TX",46,official,Austin
+austin,48453,"Travis County, TX",tx,"Austin, TX",290,official,Austin
+austin,48491,"Williamson County, TX",tx,"Austin, TX",135,official,Austin
+austin,48031,"Blanco County, TX",tx,"Austin, TX",4,added,Austin
+austin,48053,"Burnet County, TX",tx,"Austin, TX",15,added,Austin
+austin,48287,"Lee County, TX",tx,"Austin, TX",4,added,Austin
+austin,48299,"Llano County, TX",tx,"Austin, TX",8,added,Austin
+baltimore,24003,"Anne Arundel County, MD",md,"Baltimore, MD",130,official,Baltimore
+baltimore,24005,"Baltimore County, MD",md,"Baltimore, MD",219,official,Baltimore
+baltimore,24013,"Carroll County, MD",md,"Baltimore, MD",37,official,Baltimore
+baltimore,24025,"Harford County, MD",md,"Baltimore, MD",59,official,Baltimore
+baltimore,24027,"Howard County, MD",md,"Baltimore, MD",59,official,Baltimore
+baltimore,24035,"Queen Anne's County, MD",md,"Dover, DE",14,official,Baltimore
+baltimore,24510,"Baltimore city, MD",md,"Baltimore, MD",199,official,Baltimore
+birmingham,01007,"Bibb County, AL",al,"Tuscaloosa, AL",8,official,Birmingham
+birmingham,01009,"Blount County, AL",al,"Birmingham, AL",16,official,Birmingham
+birmingham,01021,"Chilton County, AL",al,"Birmingham, AL",12,official,Birmingham
+birmingham,01073,"Jefferson County, AL",al,"Birmingham, AL",189,official,Birmingham
+birmingham,01115,"St. Clair County, AL",al,"Birmingham, AL",24,official,Birmingham
+birmingham,01117,"Shelby County, AL",al,"Birmingham, AL",55,official,Birmingham
+birmingham,01127,"Walker County, AL",al,"Birmingham, AL",20,official,Birmingham
+boston,25009,"Essex County, MA",ma,"Boston, MA--NH",174,official,Boston
+boston,25017,"Middlesex County, MA",ma,"Boston, MA--NH",357,official,Boston
+boston,25021,"Norfolk County, MA",ma,"Boston, MA--NH",154,official,Boston
+boston,25023,"Plymouth County, MA",ma,"Boston, MA--NH",111,official,Boston
+boston,25025,"Suffolk County, MA",ma,"Boston, MA--NH",235,official,Boston
+boston,25027,"Worcester County, MA",ma,"Boston, MA--NH",191,official,Boston
+boston,33011,"Hillsborough County, NH",nh,"Nashua, NH--MA",103,official,Boston
+boston,33015,"Rockingham County, NH",nh,"Nashua, NH--MA",73,official,Boston
+boston,33017,"Strafford County, NH",nh,"Nashua, NH--MA",30,official,Boston
+boston,25001,"Barnstable County, MA",ma,"Boston, MA--NH",57,added,Boston
+boston,33003,"Carroll County, NH",nh,"Nashua, NH--MA",19,added,Boston
+boston,33013,"Merrimack County, NH",nh,"Nashua, NH--MA",39,added,Boston
+buffalo,36029,"Erie County, NY",ny,"Buffalo, NY",261,official,Buffalo
+buffalo,36063,"Niagara County, NY",ny,"Buffalo, NY",66,official,Buffalo
+charlotte,37007,"Anson County, NC",nc,"Charlotte, NC--SC",9,official,Charlotte
+charlotte,37025,"Cabarrus County, NC",nc,"Charlotte, NC--SC",47,official,Charlotte
+charlotte,37071,"Gaston County, NC",nc,"Charlotte, NC--SC",85,official,Charlotte
+charlotte,37097,"Iredell County, NC",nc,"Charlotte, NC--SC",46,official,Charlotte
+charlotte,37109,"Lincoln County, NC",nc,"Charlotte, NC--SC",18,official,Charlotte
+charlotte,37119,"Mecklenburg County, NC",nc,"Charlotte, NC--SC",305,official,Charlotte
+charlotte,37159,"Rowan County, NC",nc,"Charlotte, NC--SC",31,official,Charlotte
+charlotte,37179,"Union County, NC",nc,"Charlotte, NC--SC",48,official,Charlotte
+charlotte,45023,"Chester County, SC",sc,"Charlotte, NC--SC",11,official,Charlotte
+charlotte,45057,"Lancaster County, SC",sc,"Charlotte, NC--SC",22,official,Charlotte
+charlotte,45091,"York County, SC",sc,"Charlotte, NC--SC",55,official,Charlotte
+charlotte,37045,"Cleveland County, NC",nc,"Charlotte, NC--SC",24,added,Charlotte
+charlotte,37167,"Stanly County, NC",nc,"Charlotte, NC--SC",17,added,Charlotte
+chicago,17031,"Cook County, IL",il,"Chicago city, IL",1332,official,Chicago
+chicago,17037,"DeKalb County, IL",il,"Chicago city, IL",23,official,Chicago
+chicago,17043,"DuPage County, IL",il,"Chicago city, IL",219,official,Chicago
+chicago,17063,"Grundy County, IL",il,"Chicago city, IL",10,official,Chicago
+chicago,17089,"Kane County, IL",il,"Chicago city, IL",104,official,Chicago
+chicago,17093,"Kendall County, IL",il,"Chicago city, IL",21,official,Chicago
+chicago,17097,"Lake County, IL",il,"Chicago city, IL",160,official,Chicago
+chicago,17111,"McHenry County, IL",il,"Chicago city, IL",64,official,Chicago
+chicago,17197,"Will County, IL",il,"Chicago city, IL",172,official,Chicago
+chicago,18073,"Jasper County, IN",in,"Hammond city, IN",8,official,Chicago
+chicago,18089,"Lake County, IN",in,"Hammond city, IN",132,official,Chicago
+chicago,18111,"Newton County, IN",in,"Hammond city, IN",4,official,Chicago
+chicago,18127,"Porter County, IN",in,"Hammond city, IN",43,official,Chicago
+chicago,18091,"LaPorte County, IN",in,"Hammond city, IN",31,added,Chicago
+cincinnati,18029,"Dearborn County, IN",in,"Greendale--Lawrenceburg--Hidden Valley, IN--OH",13,official,Cincinnati
+cincinnati,18047,"Franklin County, IN",in,"Greensburg, IN",5,official,Cincinnati
+cincinnati,18115,"Ohio County, IN",in,"Greendale--Lawrenceburg--Hidden Valley, IN--OH",2,official,Cincinnati
+cincinnati,21015,"Boone County, KY",ky,"Cincinnati, OH--KY",30,official,Cincinnati
+cincinnati,21023,"Bracken County, KY",ky,"Maysville, KY--OH",3,official,Cincinnati
+cincinnati,21037,"Campbell County, KY",ky,"Cincinnati, OH--KY",25,official,Cincinnati
+cincinnati,21077,"Gallatin County, KY",ky,"Cincinnati, OH--KY",3,official,Cincinnati
+cincinnati,21081,"Grant County, KY",ky,"Cincinnati, OH--KY",7,official,Cincinnati
+cincinnati,21117,"Kenton County, KY",ky,"Cincinnati, OH--KY",44,official,Cincinnati
+cincinnati,21191,"Pendleton County, KY",ky,"Cincinnati, OH--KY",4,official,Cincinnati
+cincinnati,39015,"Brown County, OH",oh,"Cincinnati, OH--KY",10,official,Cincinnati
+cincinnati,39017,"Butler County, OH",oh,"Cincinnati, OH--KY",86,official,Cincinnati
+cincinnati,39025,"Clermont County, OH",oh,"Cincinnati, OH--KY",48,official,Cincinnati
+cincinnati,39061,"Hamilton County, OH",oh,"Cincinnati, OH--KY",226,official,Cincinnati
+cincinnati,39165,"Warren County, OH",oh,"Cincinnati, OH--KY",44,official,Cincinnati
+cincinnati,18155,"Switzerland County, IN",in,"Greendale--Lawrenceburg--Hidden Valley, IN--OH",3,added,Cincinnati
+cleveland,39007,"Ashtabula County, OH",oh,"Cleveland, OH",29,official,Cleveland
+cleveland,39035,"Cuyahoga County, OH",oh,"Cleveland, OH",428,official,Cleveland
+cleveland,39055,"Geauga County, OH",oh,"Cleveland, OH",21,official,Cleveland
+cleveland,39085,"Lake County, OH",oh,"Cleveland, OH",60,official,Cleveland
+cleveland,39093,"Lorain County, OH",oh,"Cleveland, OH",80,official,Cleveland
+cleveland,39103,"Medina County, OH",oh,"Cleveland, OH",42,official,Cleveland
+cleveland,39133,"Portage County, OH",oh,"Cleveland, OH",38,official,Cleveland
+cleveland,39153,"Summit County, OH",oh,"Cleveland, OH",138,official,Cleveland
+columbus,39041,"Delaware County, OH",oh,"Columbus, OH",40,official,Columbus
+columbus,39045,"Fairfield County, OH",oh,"Columbus, OH",36,official,Columbus
+columbus,39049,"Franklin County, OH",oh,"Columbus, OH",328,official,Columbus
+columbus,39073,"Hocking County, OH",oh,"Columbus, OH",7,official,Columbus
+columbus,39089,"Licking County, OH",oh,"Columbus, OH",46,official,Columbus
+columbus,39097,"Madison County, OH",oh,"Columbus, OH",12,official,Columbus
+columbus,39117,"Morrow County, OH",oh,"Mansfield, OH",9,official,Columbus
+columbus,39127,"Perry County, OH",oh,"Columbus, OH",9,official,Columbus
+columbus,39129,"Pickaway County, OH",oh,"Columbus, OH",16,official,Columbus
+columbus,39159,"Union County, OH",oh,"Columbus, OH",13,official,Columbus
+columbus,39083,"Knox County, OH",oh,"Columbus, OH",14,added,Columbus
+dallas,48085,"Collin County, TX",tx,"Dallas city, TX",220,official,Dallas-Fort Worth
+dallas,48113,"Dallas County, TX",tx,"Dallas city, TX",645,official,Dallas-Fort Worth
+dallas,48121,"Denton County, TX",tx,"Dallas city, TX",193,official,Dallas-Fort Worth
+dallas,48139,"Ellis County, TX",tx,"Dallas city, TX",36,official,Dallas-Fort Worth
+dallas,48231,"Hunt County, TX",tx,"Greenville, TX",21,official,Dallas-Fort Worth
+dallas,48251,"Johnson County, TX",tx,"Fort Worth city, TX",39,official,Dallas-Fort Worth
+dallas,48257,"Kaufman County, TX",tx,"Dallas city, TX",27,official,Dallas-Fort Worth
+dallas,48367,"Parker County, TX",tx,"Fort Worth city, TX",29,official,Dallas-Fort Worth
+dallas,48397,"Rockwall County, TX",tx,"Dallas city, TX",29,official,Dallas-Fort Worth
+dallas,48439,"Tarrant County, TX",tx,"Fort Worth city, TX",449,official,Dallas-Fort Worth
+dallas,48497,"Wise County, TX",tx,"Fort Worth city, TX",16,official,Dallas-Fort Worth
+dallas,48097,"Cooke County, TX",tx,"Dallas city, TX",9,added,Dallas-Fort Worth
+dallas,48147,"Fannin County, TX",tx,"Dallas city, TX",9,added,Dallas-Fort Worth
+dallas,48181,"Grayson County, TX",tx,"Dallas city, TX",30,added,Dallas-Fort Worth
+dallas,48221,"Hood County, TX",tx,"Fort Worth city, TX",14,added,Dallas-Fort Worth
+dallas,48337,"Montague County, TX",tx,"Dallas city, TX",8,added,Dallas-Fort Worth
+dallas,48349,"Navarro County, TX",tx,"Dallas city, TX",12,added,Dallas-Fort Worth
+dallas,48363,"Palo Pinto County, TX",tx,"Fort Worth city, TX",10,added,Dallas-Fort Worth
+dallas,48425,"Somervell County, TX",tx,"Fort Worth city, TX",3,added,Dallas-Fort Worth
+denver,08001,"Adams County, CO",co,"Denver--Aurora, CO",107,official,Denver
+denver,08005,"Arapahoe County, CO",co,"Denver--Aurora, CO",161,official,Denver
+denver,08013,"Boulder County, CO",co,"Denver--Aurora, CO",78,official,Denver
+denver,08014,"Broomfield County, CO",co,"Denver--Aurora, CO",24,official,Denver
+denver,08019,"Clear Creek County, CO",co,"Denver--Aurora, CO",4,official,Denver
+denver,08031,"Denver County, CO",co,"Denver--Aurora, CO",178,official,Denver
+denver,08035,"Douglas County, CO",co,"Denver--Aurora, CO",72,official,Denver
+denver,08039,"Elbert County, CO",co,"Denver--Aurora, CO",7,official,Denver
+denver,08047,"Gilpin County, CO",co,"Denver--Aurora, CO",2,official,Denver
+denver,08059,"Jefferson County, CO",co,"Denver--Aurora, CO",146,official,Denver
+denver,08093,"Park County, CO",co,"Denver--Aurora, CO",6,official,Denver
+denver,08123,"Weld County, CO",co,"Fort Collins, CO",83,official,Denver
+houston,48015,"Austin County, TX",tx,"Houston, TX",8,official,Houston
+houston,48039,"Brazoria County, TX",tx,"Houston, TX",78,official,Houston
+houston,48071,"Chambers County, TX",tx,"Houston, TX",8,official,Houston
+houston,48157,"Fort Bend County, TX",tx,"Houston, TX",133,official,Houston
+houston,48167,"Galveston County, TX",tx,"Houston, TX",103,official,Houston
+houston,48201,"Harris County, TX",tx,"Houston, TX",1115,official,Houston
+houston,48291,"Liberty County, TX",tx,"Houston, TX",17,official,Houston
+houston,48339,"Montgomery County, TX",tx,"Houston, TX",133,official,Houston
+houston,48407,"San Jacinto County, TX",tx,"Houston, TX",9,official,Houston
+houston,48473,"Waller County, TX",tx,"Houston, TX",11,official,Houston
+houston,48321,"Matagorda County, TX",tx,"Houston, TX",13,added,Houston
+houston,48471,"Walker County, TX",tx,"Houston, TX",12,added,Houston
+houston,48481,"Wharton County, TX",tx,"Houston, TX",12,added,Houston
+indianapolis,18011,"Boone County, IN",in,"Indianapolis, IN",11,official,Indianapolis
+indianapolis,18013,"Brown County, IN",in,"Columbus, IN",5,official,Indianapolis
+indianapolis,18057,"Hamilton County, IN",in,"Indianapolis, IN",57,official,Indianapolis
+indianapolis,18059,"Hancock County, IN",in,"Indianapolis, IN",15,official,Indianapolis
+indianapolis,18063,"Hendricks County, IN",in,"Indianapolis, IN",31,official,Indianapolis
+indianapolis,18081,"Johnson County, IN",in,"Indianapolis, IN",28,official,Indianapolis
+indianapolis,18095,"Madison County, IN",in,"Indianapolis, IN",39,official,Indianapolis
+indianapolis,18097,"Marion County, IN",in,"Indianapolis, IN",253,official,Indianapolis
+indianapolis,18109,"Morgan County, IN",in,"Indianapolis, IN",17,official,Indianapolis
+indianapolis,18145,"Shelby County, IN",in,"Indianapolis, IN",10,official,Indianapolis
+indianapolis,18159,"Tipton County, IN",in,"Indianapolis, IN",5,official,Indianapolis
+indianapolis,18065,"Henry County, IN",in,"Indianapolis, IN",13,added,Indianapolis
+indianapolis,18067,"Howard County, IN",in,"Indianapolis, IN",21,added,Indianapolis
+indianapolis,18139,"Rush County, IN",in,"Indianapolis, IN",5,added,Indianapolis
+jacksonville,12003,"Baker County, FL",fl,"Jacksonville, FL",4,official,Jacksonville
+jacksonville,12019,"Clay County, FL",fl,"Jacksonville, FL",45,official,Jacksonville
+jacksonville,12031,"Duval County, FL",fl,"Jacksonville, FL",219,official,Jacksonville
+jacksonville,12089,"Nassau County, FL",fl,"Jacksonville, FL",24,official,Jacksonville
+jacksonville,12109,"St. Johns County, FL",fl,"Jacksonville, FL",51,official,Jacksonville
+jacksonville,12007,"Bradford County, FL",fl,"Jacksonville, FL",6,added,Jacksonville
+kansas_city,20091,"Johnson County, KS",ks,"Kansas City, MO--KS",154,official,Kansas City
+kansas_city,20103,"Leavenworth County, KS",ks,"Kansas City, MO--KS",19,official,Kansas City
+kansas_city,20107,"Linn County, KS",ks,"Kansas City, MO--KS",3,official,Kansas City
+kansas_city,20121,"Miami County, KS",ks,"Kansas City, MO--KS",8,official,Kansas City
+kansas_city,20209,"Wyandotte County, KS",ks,"Kansas City, MO--KS",64,official,Kansas City
+kansas_city,29013,"Bates County, MO",mo,"Kansas City, MO--KS",4,official,Kansas City
+kansas_city,29025,"Caldwell County, MO",mo,"St. Joseph, MO--KS",3,official,Kansas City
+kansas_city,29037,"Cass County, MO",mo,"Kansas City, MO--KS",24,official,Kansas City
+kansas_city,29047,"Clay County, MO",mo,"Kansas City, MO--KS",55,official,Kansas City
+kansas_city,29049,"Clinton County, MO",mo,"St. Joseph, MO--KS",5,official,Kansas City
+kansas_city,29095,"Jackson County, MO",mo,"Kansas City, MO--KS",227,official,Kansas City
+kansas_city,29107,"Lafayette County, MO",mo,"Kansas City, MO--KS",8,official,Kansas City
+kansas_city,29165,"Platte County, MO",mo,"Kansas City, MO--KS",27,official,Kansas City
+kansas_city,29177,"Ray County, MO",mo,"Kansas City, MO--KS",6,official,Kansas City
+kansas_city,20059,"Franklin County, KS",ks,"Kansas City, MO--KS",6,added,Kansas City
+las_vegas,32003,"Clark County, NV",nv,"Las Vegas--Henderson--Paradise, NV",535,official,Las Vegas
+las_vegas,32023,"Nye County, NV",nv,"Las Vegas--Henderson--Paradise, NV",15,added,Las Vegas
+los_angeles,06037,"Los Angeles County, CA",ca,"Los Angeles--Long Beach--Anaheim, CA",2498,official,Los Angeles-Riverside
+los_angeles,06059,"Orange County, CA",ca,"Los Angeles--Long Beach--Anaheim, CA",614,official,Los Angeles-Riverside
+los_angeles,06065,"Riverside County, CA",ca,"Los Angeles--Long Beach--Anaheim, CA",518,official,Los Angeles-Riverside
+los_angeles,06071,"San Bernardino County, CA",ca,"Los Angeles--Long Beach--Anaheim, CA",466,official,Los Angeles-Riverside
+los_angeles,06111,"Ventura County, CA",ca,"Los Angeles--Long Beach--Anaheim, CA",190,official,Los Angeles-Riverside
+louisville,18019,"Clark County, IN",in,"Louisville/Jefferson County, KY--IN",27,official,Louisville
+louisville,18043,"Floyd County, IN",in,"Louisville/Jefferson County, KY--IN",20,official,Louisville
+louisville,18061,"Harrison County, IN",in,"Louisville/Jefferson County, KY--IN",9,official,Louisville
+louisville,18175,"Washington County, IN",in,"Louisville/Jefferson County, KY--IN",7,official,Louisville
+louisville,21029,"Bullitt County, KY",ky,"Louisville/Jefferson County, KY--IN",22,official,Louisville
+louisville,21103,"Henry County, KY",ky,"Louisville/Jefferson County, KY--IN",5,official,Louisville
+louisville,21111,"Jefferson County, KY",ky,"Louisville/Jefferson County, KY--IN",216,official,Louisville
+louisville,21163,"Meade County, KY",ky,"Elizabethtown--Radcliff, KY",9,official,Louisville
+louisville,21179,"Nelson County, KY",ky,"Bardstown, KY",11,official,Louisville
+louisville,21185,"Oldham County, KY",ky,"Louisville/Jefferson County, KY--IN",15,official,Louisville
+louisville,21211,"Shelby County, KY",ky,"Louisville/Jefferson County, KY--IN",12,official,Louisville
+louisville,21215,"Spencer County, KY",ky,"Louisville/Jefferson County, KY--IN",4,official,Louisville
+louisville,18025,"Crawford County, IN",in,"Louisville/Jefferson County, KY--IN",3,added,Louisville
+louisville,18143,"Scott County, IN",in,"Louisville/Jefferson County, KY--IN",5,added,Louisville
+memphis,05035,"Crittenden County, AR",ar,"Memphis, TN--MS--AR",20,official,Memphis
+memphis,28009,"Benton County, MS",ms,"Memphis, TN--MS--AR",3,official,Memphis
+memphis,28033,"DeSoto County, MS",ms,"Memphis, TN--MS--AR",41,official,Memphis
+memphis,28093,"Marshall County, MS",ms,"Memphis, TN--MS--AR",10,official,Memphis
+memphis,28137,"Tate County, MS",ms,"Memphis, TN--MS--AR",6,official,Memphis
+memphis,28143,"Tunica County, MS",ms,"Memphis, TN--MS--AR",4,official,Memphis
+memphis,47047,"Fayette County, TN",tn,"Memphis, TN--MS--AR",11,official,Memphis
+memphis,47157,"Shelby County, TN",tn,"Memphis, TN--MS--AR",251,official,Memphis
+memphis,47167,"Tipton County, TN",tn,"Memphis, TN--MS--AR",13,official,Memphis
+miami,12011,"Broward County, FL",fl,"Miami city, FL",417,official,Miami
+miami,12086,"Miami-Dade County, FL",fl,"Miami city, FL",707,official,Miami
+miami,12099,"Palm Beach County, FL",fl,"Port St. Lucie city, FL",373,official,Miami
+miami,12085,"Martin County, FL",fl,"Port St. Lucie city, FL",43,added,Miami
+miami,12087,"Monroe County, FL",fl,"Miami city, FL",29,added,Miami
+milwaukee,55079,"Milwaukee County, WI",wi,"Milwaukee, WI",302,official,Milwaukee
+milwaukee,55089,"Ozaukee County, WI",wi,"Milwaukee, WI",22,official,Milwaukee
+milwaukee,55131,"Washington County, WI",wi,"Milwaukee, WI",30,official,Milwaukee
+milwaukee,55133,"Waukesha County, WI",wi,"Milwaukee, WI",98,official,Milwaukee
+milwaukee,55055,"Jefferson County, WI",wi,"Milwaukee, WI",21,added,Milwaukee
+minneapolis,27003,"Anoka County, MN",mn,"Minneapolis city, MN",90,official,Minneapolis-St. Paul
+minneapolis,27019,"Carver County, MN",mn,"Minneapolis city, MN",25,official,Minneapolis-St. Paul
+minneapolis,27025,"Chisago County, MN",mn,"Minneapolis city, MN",13,official,Minneapolis-St. Paul
+minneapolis,27037,"Dakota County, MN",mn,"Minneapolis city, MN",106,official,Minneapolis-St. Paul
+minneapolis,27053,"Hennepin County, MN",mn,"Minneapolis city, MN",329,official,Minneapolis-St. Paul
+minneapolis,27059,"Isanti County, MN",mn,"Minneapolis city, MN",9,official,Minneapolis-St. Paul
+minneapolis,27079,"Le Sueur County, MN",mn,"Mankato, MN",7,official,Minneapolis-St. Paul
+minneapolis,27095,"Mille Lacs County, MN",mn,"St. Cloud, MN",7,official,Minneapolis-St. Paul
+minneapolis,27123,"Ramsey County, MN",mn,"Minneapolis city, MN",143,official,Minneapolis-St. Paul
+minneapolis,27139,"Scott County, MN",mn,"Minneapolis city, MN",32,official,Minneapolis-St. Paul
+minneapolis,27141,"Sherburne County, MN",mn,"St. Cloud, MN",19,official,Minneapolis-St. Paul
+minneapolis,27163,"Washington County, MN",mn,"Minneapolis city, MN",59,official,Minneapolis-St. Paul
+minneapolis,27171,"Wright County, MN",mn,"Otsego city, MN",27,official,Minneapolis-St. Paul
+minneapolis,55093,"Pierce County, WI",wi,"Minneapolis city, MN",8,official,Minneapolis-St. Paul
+minneapolis,55109,"St. Croix County, WI",wi,"Minneapolis city, MN",18,official,Minneapolis-St. Paul
+minneapolis,27065,"Kanabec County, MN",mn,"Minneapolis city, MN",4,added,Minneapolis-St. Paul
+minneapolis,27085,"McLeod County, MN",mn,"Otsego city, MN",9,added,Minneapolis-St. Paul
+minneapolis,27093,"Meeker County, MN",mn,"Otsego city, MN",6,added,Minneapolis-St. Paul
+minneapolis,27115,"Pine County, MN",mn,"Minneapolis city, MN",9,added,Minneapolis-St. Paul
+minneapolis,27143,"Sibley County, MN",mn,"Otsego city, MN",4,added,Minneapolis-St. Paul
+nashville,47015,"Cannon County, TN",tn,"Murfreesboro, TN",4,official,Nashville
+nashville,47021,"Cheatham County, TN",tn,"Nashville-Davidson, TN",9,official,Nashville
+nashville,47037,"Davidson County, TN",tn,"Nashville-Davidson, TN",174,official,Nashville
+nashville,47043,"Dickson County, TN",tn,"Nashville-Davidson, TN",11,official,Nashville
+nashville,47081,"Hickman County, TN",tn,"Nashville-Davidson, TN",7,official,Nashville
+nashville,47111,"Macon County, TN",tn,"Nashville-Davidson, TN",5,official,Nashville
+nashville,47119,"Maury County, TN",tn,"Columbia, TN",21,official,Nashville
+nashville,47147,"Robertson County, TN",tn,"Nashville-Davidson, TN",15,official,Nashville
+nashville,47149,"Rutherford County, TN",tn,"Murfreesboro, TN",64,official,Nashville
+nashville,47159,"Smith County, TN",tn,"Nashville-Davidson, TN",5,official,Nashville
+nashville,47165,"Sumner County, TN",tn,"Nashville-Davidson, TN",43,official,Nashville
+nashville,47169,"Trousdale County, TN",tn,"Nashville-Davidson, TN",2,official,Nashville
+nashville,47187,"Williamson County, TN",tn,"Nashville-Davidson, TN",46,official,Nashville
+nashville,47189,"Wilson County, TN",tn,"Nashville-Davidson, TN",28,official,Nashville
+nashville,47003,"Bedford County, TN",tn,"Murfreesboro, TN",10,added,Nashville
+nashville,47031,"Coffee County, TN",tn,"Murfreesboro, TN",17,added,Nashville
+nashville,47085,"Humphreys County, TN",tn,"Nashville-Davidson, TN",5,added,Nashville
+nashville,47117,"Marshall County, TN",tn,"Murfreesboro, TN",6,added,Nashville
+new_york,34003,"Bergen County, NJ",nj,"Newark city, NJ",203,official,New York
+new_york,34013,"Essex County, NJ",nj,"Newark city, NJ",211,official,New York
+new_york,34017,"Hudson County, NJ",nj,"Newark city, NJ",183,official,New York
+new_york,34019,"Hunterdon County, NJ",nj,"Newark city, NJ",30,official,New York
+new_york,34021,"Mercer County, NJ",nj,"Trenton city, NJ",84,official,New York
+new_york,34023,"Middlesex County, NJ",nj,"Newark city, NJ",192,official,New York
+new_york,34025,"Monmouth County, NJ",nj,"Toms River CDP, NJ",155,official,New York
+new_york,34027,"Morris County, NJ",nj,"Newark city, NJ",110,official,New York
+new_york,34029,"Ocean County, NJ",nj,"Toms River CDP, NJ",145,official,New York
+new_york,34031,"Passaic County, NJ",nj,"Newark city, NJ",120,official,New York
+new_york,34035,"Somerset County, NJ",nj,"Newark city, NJ",74,official,New York
+new_york,34037,"Sussex County, NJ",nj,"Newark city, NJ",42,official,New York
+new_york,34039,"Union County, NJ",nj,"Newark city, NJ",120,official,New York
+new_york,36005,"Bronx County, NY",ny,"New York city, NY",361,official,New York
+new_york,36027,"Dutchess County, NY",ny,"Yonkers city, NY",82,official,New York
+new_york,36047,"Kings County, NY",ny,"New York city, NY",805,official,New York
+new_york,36059,"Nassau County, NY",ny,"New York city, NY",286,official,New York
+new_york,36061,"New York County, NY",ny,"New York city, NY",310,official,New York
+new_york,36071,"Orange County, NY",ny,"Yonkers city, NY",92,official,New York
+new_york,36079,"Putnam County, NY",ny,"Yonkers city, NY",24,official,New York
+new_york,36081,"Queens County, NY",ny,"New York city, NY",725,official,New York
+new_york,36085,"Richmond County, NY",ny,"New York city, NY",126,official,New York
+new_york,36087,"Rockland County, NY",ny,"Yonkers city, NY",80,official,New York
+new_york,36103,"Suffolk County, NY",ny,"New York city, NY",385,official,New York
+new_york,36119,"Westchester County, NY",ny,"Yonkers city, NY",241,official,New York
+new_york,34041,"Warren County, NJ",nj,"Newark city, NJ",23,added,New York
+new_york,36105,"Sullivan County, NY",ny,"Yonkers city, NY",31,added,New York
+new_york,36111,"Ulster County, NY",ny,"Yonkers city, NY",50,added,New York
+oklahoma_city,40017,"Canadian County, OK",ok,"Oklahoma City, OK",37,official,Oklahoma City
+oklahoma_city,40027,"Cleveland County, OK",ok,"Oklahoma City, OK",71,official,Oklahoma City
+oklahoma_city,40051,"Grady County, OK",ok,"Oklahoma City, OK",15,official,Oklahoma City
+oklahoma_city,40081,"Lincoln County, OK",ok,"Oklahoma City, OK",8,official,Oklahoma City
+oklahoma_city,40083,"Logan County, OK",ok,"Oklahoma City, OK",13,official,Oklahoma City
+oklahoma_city,40087,"McClain County, OK",ok,"Oklahoma City, OK",9,official,Oklahoma City
+oklahoma_city,40109,"Oklahoma County, OK",ok,"Oklahoma City, OK",266,official,Oklahoma City
+oklahoma_city,40011,"Blaine County, OK",ok,"Oklahoma City, OK",5,added,Oklahoma City
+oklahoma_city,40015,"Caddo County, OK",ok,"Oklahoma City, OK",10,added,Oklahoma City
+oklahoma_city,40073,"Kingfisher County, OK",ok,"Oklahoma City, OK",4,added,Oklahoma City
+oklahoma_city,40125,"Pottawatomie County, OK",ok,"Oklahoma City, OK",20,added,Oklahoma City
+omaha,19085,"Harrison County, IA",ia,"Omaha, NE--IA",5,official,Omaha
+omaha,19129,"Mills County, IA",ia,"Omaha, NE--IA",5,official,Omaha
+omaha,19155,"Pottawattamie County, IA",ia,"Omaha, NE--IA",30,official,Omaha
+omaha,31025,"Cass County, NE",ne,"Omaha, NE--IA",6,official,Omaha
+omaha,31055,"Douglas County, NE",ne,"Omaha, NE--IA",163,official,Omaha
+omaha,31153,"Sarpy County, NE",ne,"Omaha, NE--IA",47,official,Omaha
+omaha,31155,"Saunders County, NE",ne,"Lincoln, NE",5,official,Omaha
+omaha,31177,"Washington County, NE",ne,"Omaha, NE--IA",5,official,Omaha
+omaha,31021,"Burt County, NE",ne,"Omaha, NE--IA",3,added,Omaha
+omaha,31053,"Dodge County, NE",ne,"Omaha, NE--IA",9,added,Omaha
+orlando,12069,"Lake County, FL",fl,"Orlando, FL",75,official,Orlando
+orlando,12095,"Orange County, FL",fl,"Orlando, FL",267,official,Orlando
+orlando,12097,"Osceola County, FL",fl,"Orlando, FL",59,official,Orlando
+orlando,12117,"Seminole County, FL",fl,"Orlando, FL",89,official,Orlando
+philadelphia,10003,"New Castle County, DE",de,"Philadelphia city, PA",145,official,Philadelphia
+philadelphia,24015,"Cecil County, MD",md,"Philadelphia city, PA",21,official,Philadelphia
+philadelphia,34005,"Burlington County, NJ",nj,"Trenton city, NJ",117,official,Philadelphia
+philadelphia,34007,"Camden County, NJ",nj,"Trenton city, NJ",129,official,Philadelphia
+philadelphia,34015,"Gloucester County, NJ",nj,"Trenton city, NJ",69,official,Philadelphia
+philadelphia,34033,"Salem County, NJ",nj,"Trenton city, NJ",25,official,Philadelphia
+philadelphia,42017,"Bucks County, PA",pa,"Philadelphia city, PA",147,official,Philadelphia
+philadelphia,42029,"Chester County, PA",pa,"Philadelphia city, PA",124,official,Philadelphia
+philadelphia,42045,"Delaware County, PA",pa,"Philadelphia city, PA",152,official,Philadelphia
+philadelphia,42091,"Montgomery County, PA",pa,"Philadelphia city, PA",219,official,Philadelphia
+philadelphia,42101,"Philadelphia County, PA",pa,"Philadelphia city, PA",408,official,Philadelphia
+phoenix,04013,"Maricopa County, AZ",az,"Phoenix--Mesa--Scottsdale, AZ",1009,official,Phoenix
+phoenix,04021,"Pinal County, AZ",az,"Phoenix--Mesa--Scottsdale, AZ",95,official,Phoenix
+phoenix,04007,"Gila County, AZ",az,"Phoenix--Mesa--Scottsdale, AZ",16,added,Phoenix
+pittsburgh,42003,"Allegheny County, PA",pa,"Pittsburgh, PA",394,official,Pittsburgh
+pittsburgh,42005,"Armstrong County, PA",pa,"Pittsburgh, PA",19,official,Pittsburgh
+pittsburgh,42007,"Beaver County, PA",pa,"Pittsburgh, PA",53,official,Pittsburgh
+pittsburgh,42019,"Butler County, PA",pa,"Pittsburgh, PA",47,official,Pittsburgh
+pittsburgh,42051,"Fayette County, PA",pa,"Pittsburgh, PA",36,official,Pittsburgh
+pittsburgh,42073,"Lawrence County, PA",pa,"Youngstown, OH",28,official,Pittsburgh
+pittsburgh,42125,"Washington County, PA",pa,"Pittsburgh, PA",62,official,Pittsburgh
+pittsburgh,42129,"Westmoreland County, PA",pa,"Pittsburgh, PA",113,official,Pittsburgh
+pittsburgh,42059,"Greene County, PA",pa,"Pittsburgh, PA",10,added,Pittsburgh
+portland,41005,"Clackamas County, OR",or,"Portland, OR--WA",87,official,Portland
+portland,41009,"Columbia County, OR",or,"Portland, OR--WA",11,official,Portland
+portland,41047,"Marion County, OR",or,"Portland, OR--WA",65,official,Portland
+portland,41051,"Multnomah County, OR",or,"Portland, OR--WA",197,official,Portland
+portland,41053,"Polk County, OR",or,"Portland, OR--WA",16,official,Portland
+portland,41067,"Washington County, OR",or,"Portland, OR--WA",134,official,Portland
+portland,41071,"Yamhill County, OR",or,"Portland, OR--WA",19,official,Portland
+portland,53011,"Clark County, WA",wa,"Portland, OR--WA",115,official,Portland
+portland,53059,"Skamania County, WA",wa,"Portland, OR--WA",5,official,Portland
+portland,53015,"Cowlitz County, WA",wa,"Portland, OR--WA",30,added,Portland
+providence,25005,"Bristol County, MA",ma,"Providence, RI--MA",131,official,Providence
+providence,44001,"Bristol County, RI",ri,"Providence, RI--MA",11,official,Providence
+providence,44003,"Kent County, RI",ri,"Providence, RI--MA",39,official,Providence
+providence,44005,"Newport County, RI",ri,"Providence, RI--MA",24,official,Providence
+providence,44007,"Providence County, RI",ri,"Providence, RI--MA",145,official,Providence
+providence,44009,"Washington County, RI",ri,"Providence, RI--MA",31,official,Providence
+raleigh,37037,"Chatham County, NC",nc,"Raleigh, NC",19,official,Raleigh-Durham
+raleigh,37063,"Durham County, NC",nc,"Raleigh, NC",68,official,Raleigh-Durham
+raleigh,37069,"Franklin County, NC",nc,"Raleigh, NC",16,official,Raleigh-Durham
+raleigh,37101,"Johnston County, NC",nc,"Raleigh, NC",53,official,Raleigh-Durham
+raleigh,37135,"Orange County, NC",nc,"Raleigh, NC",42,official,Raleigh-Durham
+raleigh,37145,"Person County, NC",nc,"Raleigh, NC",7,official,Raleigh-Durham
+raleigh,37183,"Wake County, NC",nc,"Raleigh, NC",230,official,Raleigh-Durham
+raleigh,37077,"Granville County, NC",nc,"Raleigh, NC",15,added,Raleigh-Durham
+raleigh,37181,"Vance County, NC",nc,"Raleigh, NC",12,added,Raleigh-Durham
+raleigh,37185,"Warren County, NC",nc,"Raleigh, NC",7,added,Raleigh-Durham
+richmond,51007,"Amelia County, VA",va,"Richmond, VA",3,official,Richmond
+richmond,51036,"Charles City County, VA",va,"Richmond, VA",3,official,Richmond
+richmond,51041,"Chesterfield County, VA",va,"Richmond, VA",75,official,Richmond
+richmond,51053,"Dinwiddie County, VA",va,"Richmond, VA",9,official,Richmond
+richmond,51075,"Goochland County, VA",va,"Richmond, VA",6,official,Richmond
+richmond,51085,"Hanover County, VA",va,"Richmond, VA",25,official,Richmond
+richmond,51087,"Henrico County, VA",va,"Richmond, VA",85,official,Richmond
+richmond,51097,"King and Queen County, VA",va,"Richmond, VA",2,official,Richmond
+richmond,51101,"King William County, VA",va,"Richmond, VA",4,official,Richmond
+richmond,51127,"New Kent County, VA",va,"Richmond, VA",4,official,Richmond
+richmond,51145,"Powhatan County, VA",va,"Richmond, VA",6,official,Richmond
+richmond,51149,"Prince George County, VA",va,"Richmond, VA",7,official,Richmond
+richmond,51183,"Sussex County, VA",va,"Richmond, VA",5,official,Richmond
+richmond,51570,"Colonial Heights city, VA",va,"Richmond, VA",5,official,Richmond
+richmond,51670,"Hopewell city, VA",va,"Richmond, VA",7,official,Richmond
+richmond,51730,"Petersburg city, VA",va,"Richmond, VA",11,official,Richmond
+richmond,51760,"Richmond city, VA",va,"Richmond, VA",75,official,Richmond
+rochester,36051,"Livingston County, NY",ny,"Rochester, NY",18,official,Rochester
+rochester,36055,"Monroe County, NY",ny,"Rochester, NY",211,official,Rochester
+rochester,36069,"Ontario County, NY",ny,"Rochester, NY",40,official,Rochester
+rochester,36073,"Orleans County, NY",ny,"Rochester, NY",14,official,Rochester
+rochester,36117,"Wayne County, NY",ny,"Rochester, NY",26,official,Rochester
+rochester,36123,"Yates County, NY",ny,"Rochester, NY",8,added,Rochester
+sacramento,06017,"El Dorado County, CA",ca,"Reno, NV--CA",55,official,Sacramento
+sacramento,06061,"Placer County, CA",ca,"Sacramento, CA",92,official,Sacramento
+sacramento,06067,"Sacramento County, CA",ca,"Sacramento, CA",363,official,Sacramento
+sacramento,06113,"Yolo County, CA",ca,"Sacramento, CA",53,official,Sacramento
+sacramento,06057,"Nevada County, CA",ca,"Sacramento, CA",26,added,Sacramento
+sacramento,06101,"Sutter County, CA",ca,"Sacramento, CA",21,added,Sacramento
+sacramento,06115,"Yuba County, CA",ca,"Sacramento, CA",19,added,Sacramento
+salt_lake_city,49011,"Davis County, UT",ut,"Salt Lake City, UT",66,official,Salt Lake City
+salt_lake_city,49023,"Juab County, UT",ut,"Salt Lake City, UT",2,official,Salt Lake City
+salt_lake_city,49029,"Morgan County, UT",ut,"Salt Lake City, UT",3,official,Salt Lake City
+salt_lake_city,49035,"Salt Lake County, UT",ut,"Salt Lake City, UT",251,official,Salt Lake City
+salt_lake_city,49045,"Tooele County, UT",ut,"Salt Lake City, UT",17,official,Salt Lake City
+salt_lake_city,49049,"Utah County, UT",ut,"Salt Lake City, UT",156,official,Salt Lake City
+salt_lake_city,49057,"Weber County, UT",ut,"Salt Lake City, UT",58,official,Salt Lake City
+salt_lake_city,49039,"Sanpete County, UT",ut,"Salt Lake City, UT",7,added,Salt Lake City
+salt_lake_city,49043,"Summit County, UT",ut,"Salt Lake City, UT",14,added,Salt Lake City
+salt_lake_city,49051,"Wasatch County, UT",ut,"Salt Lake City, UT",10,added,Salt Lake City
+san_antonio,48013,"Atascosa County, TX",tx,"San Antonio, TX",13,official,San Antonio
+san_antonio,48019,"Bandera County, TX",tx,"San Antonio, TX",7,official,San Antonio
+san_antonio,48029,"Bexar County, TX",tx,"San Antonio, TX",375,official,San Antonio
+san_antonio,48091,"Comal County, TX",tx,"San Antonio, TX",33,official,San Antonio
+san_antonio,48187,"Guadalupe County, TX",tx,"San Antonio, TX",41,official,San Antonio
+san_antonio,48259,"Kendall County, TX",tx,"San Antonio, TX",9,official,San Antonio
+san_antonio,48325,"Medina County, TX",tx,"San Antonio, TX",11,official,San Antonio
+san_antonio,48493,"Wilson County, TX",tx,"San Antonio, TX",12,official,San Antonio
+san_antonio,48163,"Frio County, TX",tx,"San Antonio, TX",6,added,San Antonio
+san_antonio,48255,"Karnes County, TX",tx,"San Antonio, TX",5,added,San Antonio
+san_diego,06073,"San Diego County, CA",ca,"San Diego, CA",737,official,San Diego
+san_francisco,06001,"Alameda County, CA",ca,"San Francisco--Oakland, CA",379,official,San Francisco-San Jose
+san_francisco,06013,"Contra Costa County, CA",ca,"San Francisco--Oakland, CA",242,official,San Francisco-San Jose
+san_francisco,06041,"Marin County, CA",ca,"San Francisco--Oakland, CA",63,official,San Francisco-San Jose
+san_francisco,06069,"San Benito County, CA",ca,"San Jose, CA",12,official,San Francisco-San Jose
+san_francisco,06075,"San Francisco County, CA",ca,"San Francisco--Oakland, CA",244,official,San Francisco-San Jose
+san_francisco,06081,"San Mateo County, CA",ca,"San Francisco--Oakland, CA",174,official,San Francisco-San Jose
+san_francisco,06085,"Santa Clara County, CA",ca,"San Jose, CA",408,official,San Francisco-San Jose
+san_francisco,06095,"Solano County, CA",ca,"San Francisco--Oakland, CA",100,official,San Francisco-San Jose
+san_francisco,06055,"Napa County, CA",ca,"San Francisco--Oakland, CA",40,added,San Francisco-San Jose
+san_francisco,06087,"Santa Cruz County, CA",ca,"San Jose, CA",70,added,San Francisco-San Jose
+seattle,53033,"King County, WA",wa,"Seattle--Tacoma, WA",495,official,Seattle
+seattle,53053,"Pierce County, WA",wa,"Seattle--Tacoma, WA",193,official,Seattle
+seattle,53061,"Snohomish County, WA",wa,"Seattle--Tacoma, WA",175,official,Seattle
+seattle,53067,"Thurston County, WA",wa,"Seattle--Tacoma, WA",62,official,Seattle
+seattle,53029,"Island County, WA",wa,"Seattle--Tacoma, WA",24,added,Seattle
+seattle,53035,"Kitsap County, WA",wa,"Seattle--Tacoma, WA",60,added,Seattle
+seattle,53041,"Lewis County, WA",wa,"Seattle--Tacoma, WA",21,added,Seattle
+seattle,53045,"Mason County, WA",wa,"Seattle--Tacoma, WA",19,added,Seattle
+seattle,53057,"Skagit County, WA",wa,"Seattle--Tacoma, WA",42,added,Seattle
+st_louis,17005,"Bond County, IL",il,"Granite City city, IL",4,official,St. Louis
+st_louis,17013,"Calhoun County, IL",il,"Granite City city, IL",2,official,St. Louis
+st_louis,17027,"Clinton County, IL",il,"Centralia, IL",9,official,St. Louis
+st_louis,17083,"Jersey County, IL",il,"Granite City city, IL",6,official,St. Louis
+st_louis,17117,"Macoupin County, IL",il,"Granite City city, IL",13,official,St. Louis
+st_louis,17119,"Madison County, IL",il,"Granite City city, IL",63,official,St. Louis
+st_louis,17133,"Monroe County, IL",il,"St. Louis city, MO",7,official,St. Louis
+st_louis,17163,"St. Clair County, IL",il,"St. Louis city, MO",68,official,St. Louis
+st_louis,29071,"Franklin County, MO",mo,"St. Louis city, MO",28,official,St. Louis
+st_louis,29099,"Jefferson County, MO",mo,"St. Louis city, MO",49,official,St. Louis
+st_louis,29113,"Lincoln County, MO",mo,"St. Louis city, MO",13,official,St. Louis
+st_louis,29183,"St. Charles County, MO",mo,"St. Louis city, MO",85,official,St. Louis
+st_louis,29189,"St. Louis County, MO",mo,"St. Louis city, MO",236,official,St. Louis
+st_louis,29219,"Warren County, MO",mo,"St. Louis city, MO",9,official,St. Louis
+st_louis,29510,"St. Louis city, MO",mo,"St. Louis city, MO",104,official,St. Louis
+st_louis,29055,"Crawford County, MO",mo,"St. Louis city, MO",8,added,St. Louis
+st_louis,29073,"Gasconade County, MO",mo,"St. Louis city, MO",5,added,St. Louis
+st_louis,29139,"Montgomery County, MO",mo,"St. Louis city, MO",4,added,St. Louis
+tampa,12053,"Hernando County, FL",fl,"Tampa--St. Petersburg, FL",47,official,Tampa
+tampa,12057,"Hillsborough County, FL",fl,"Tampa--St. Petersburg, FL",335,official,Tampa
+tampa,12101,"Pasco County, FL",fl,"Tampa--St. Petersburg, FL",131,official,Tampa
+tampa,12103,"Pinellas County, FL",fl,"Tampa--St. Petersburg, FL",275,official,Tampa
+virginia_beach,37029,"Camden County, NC",nc,"Virginia Beach city, VA",2,official,Virginia Beach
+virginia_beach,37053,"Currituck County, NC",nc,"Virginia Beach city, VA",10,official,Virginia Beach
+virginia_beach,37073,"Gates County, NC",nc,"Virginia Beach city, VA",3,official,Virginia Beach
+virginia_beach,51073,"Gloucester County, VA",va,"Newport News city, VA",9,official,Virginia Beach
+virginia_beach,51093,"Isle of Wight County, VA",va,"Virginia Beach city, VA",9,official,Virginia Beach
+virginia_beach,51095,"James City County, VA",va,"Newport News city, VA",17,official,Virginia Beach
+virginia_beach,51115,"Mathews County, VA",va,"Newport News city, VA",5,official,Virginia Beach
+virginia_beach,51181,"Surry County, VA",va,"Virginia Beach city, VA",2,official,Virginia Beach
+virginia_beach,51199,"York County, VA",va,"Newport News city, VA",16,official,Virginia Beach
+virginia_beach,51550,"Chesapeake city, VA",va,"Virginia Beach city, VA",61,official,Virginia Beach
+virginia_beach,51650,"Hampton city, VA",va,"Newport News city, VA",37,official,Virginia Beach
+virginia_beach,51700,"Newport News city, VA",va,"Newport News city, VA",47,official,Virginia Beach
+virginia_beach,51710,"Norfolk city, VA",va,"Virginia Beach city, VA",81,official,Virginia Beach
+virginia_beach,51735,"Poquoson city, VA",va,"Newport News city, VA",4,official,Virginia Beach
+virginia_beach,51740,"Portsmouth city, VA",va,"Virginia Beach city, VA",31,official,Virginia Beach
+virginia_beach,51800,"Suffolk city, VA",va,"Virginia Beach city, VA",36,official,Virginia Beach
+virginia_beach,51810,"Virginia Beach city, VA",va,"Virginia Beach city, VA",112,official,Virginia Beach
+virginia_beach,51830,"Williamsburg city, VA",va,"Newport News city, VA",3,official,Virginia Beach
+virginia_beach,51119,"Middlesex County, VA",va,"Newport News city, VA",5,added,Virginia Beach
+virginia_beach,51175,"Southampton County, VA",va,"Virginia Beach city, VA",6,added,Virginia Beach
+virginia_beach,51620,"Franklin city, VA",va,"Virginia Beach city, VA",2,added,Virginia Beach
+washington,11001,"District of Columbia, DC",dc,"Washington city, DC",206,official,Washington
+washington,24017,"Charles County, MD",md,"Washington city, DC",35,official,Washington
+washington,24021,"Frederick County, MD",md,"Germantown CDP, MD",65,official,Washington
+washington,24031,"Montgomery County, MD",md,"Germantown CDP, MD",232,official,Washington
+washington,24033,"Prince George's County, MD",md,"Washington city, DC",214,official,Washington
+washington,51013,"Arlington County, VA",va,"Washington city, DC",71,official,Washington
+washington,51043,"Clarke County, VA",va,"Leesburg town, VA",4,official,Washington
+washington,51047,"Culpeper County, VA",va,"Warrenton--New Baltimore, VA",10,official,Washington
+washington,51059,"Fairfax County, VA",va,"Washington city, DC",274,official,Washington
+washington,51061,"Fauquier County, VA",va,"Warrenton--New Baltimore, VA",20,official,Washington
+washington,51107,"Loudoun County, VA",va,"Leesburg town, VA",75,official,Washington
+washington,51153,"Prince William County, VA",va,"Washington city, DC",93,official,Washington
+washington,51157,"Rappahannock County, VA",va,"Warrenton--New Baltimore, VA",2,official,Washington
+washington,51177,"Spotsylvania County, VA",va,"Fredericksburg, VA",34,official,Washington
+washington,51179,"Stafford County, VA",va,"Fredericksburg, VA",32,official,Washington
+washington,51187,"Warren County, VA",va,"Leesburg town, VA",9,official,Washington
+washington,51510,"Alexandria city, VA",va,"Washington city, DC",48,official,Washington
+washington,51600,"Fairfax city, VA",va,"Washington city, DC",5,official,Washington
+washington,51610,"Falls Church city, VA",va,"Washington city, DC",3,official,Washington
+washington,51630,"Fredericksburg city, VA",va,"Fredericksburg, VA",7,official,Washington
+washington,51683,"Manassas city, VA",va,"Washington city, DC",7,official,Washington
+washington,51685,"Manassas Park city, VA",va,"Washington city, DC",3,official,Washington
+washington,54037,"Jefferson County, WV",wv,"Leesburg town, VA",15,official,Washington
+washington,24009,"Calvert County, MD",md,"Washington city, DC",19,added,Washington
+washington,24037,"St. Mary's County, MD",md,"Washington city, DC",23,added,Washington
+washington,24043,"Washington County, MD",md,"Germantown CDP, MD",36,added,Washington
+washington,51033,"Caroline County, VA",va,"Fredericksburg, VA",9,added,Washington
+washington,51069,"Frederick County, VA",va,"Leesburg town, VA",19,added,Washington
+washington,51099,"King George County, VA",va,"Fredericksburg, VA",6,added,Washington
+washington,51113,"Madison County, VA",va,"Warrenton--New Baltimore, VA",4,added,Washington
+washington,51137,"Orange County, VA",va,"Warrenton--New Baltimore, VA",8,added,Washington
+washington,51193,"Westmoreland County, VA",va,"Fredericksburg, VA",6,added,Washington
+washington,51840,"Winchester city, VA",va,"Leesburg town, VA",6,added,Washington
+washington,54003,"Berkeley County, WV",wv,"Leesburg town, VA",26,added,Washington

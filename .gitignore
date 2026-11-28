@@ -1,0 +1,8 @@
+# Downloaded and derived data are rebuilt by the scripts and are not stored in the repository
+data/
+
+# R and editor files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
