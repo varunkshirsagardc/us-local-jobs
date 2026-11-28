@@ -77,10 +77,8 @@ The scripts were written with an AI coding assistant (Claude, by Anthropic) at t
 
 The code and figures are free for anyone to use under the licenses below. They are provided as they are, without support. Geospatial Diagnostics LLC does not answer questions about installing or running the scripts.
 
-For a consulting engagement, contact varun@geospatialdiagnostics.com.
-
-## License and contact
+## License
 
 The code is licensed under the MIT License. The figures are licensed under CC BY 4.0, which allows reuse with credit to Geospatial Diagnostics LLC. The data belong to their public sources.
 
-Geospatial Diagnostics LLC, https://geospatialdiagnostics.com, varun@geospatialdiagnostics.com
+Geospatial Diagnostics LLC, https://geospatialdiagnostics.com
