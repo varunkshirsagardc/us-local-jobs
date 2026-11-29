@@ -28,11 +28,20 @@ x_title <- "Share of the hexagon that was built in 2014, %"
 y_title <- "Change in built surface, 2014-24, percentage points"
 firm_name <- "Geospatial Diagnostics LLC"
 # Names for the hexagons that are labeled, by the center of the hexagon as written in the input file
-named <- data.table(lat = c(33.081, 33.104, 33.089, 32.925, 32.992, 32.989, 32.951, 32.792, 32.784, 32.799, 32.836),
-                    lon = c(-96.834, -96.830, -96.808, -96.981, -96.704, -97.188, -96.831, -96.786, -96.811, -96.833, -96.851),
-                    name = c("Legacy West", "Frisco (The Star)", "Frisco", "Las Colinas", "CityLine, Richardson", "Westlake",
-                             "North Dallas", "Uptown", "Downtown", "Medical district", "Love Field"))
+named <- data.table(lat = c(33.081, 33.104, 32.992, 32.989, 32.836),
+                    lon = c(-96.834, -96.830, -96.704, -97.188, -96.851),
+                    name = c("Legacy West", "Frisco (The Star)", "CityLine, Richardson", "Westlake", "Love Field"))
 out_folder <- file.path(derived, "summary_hex", "maps_note")
+# The version for phone screens. The sheet is as wide as a phone shows it (4.65 inches is 335 pixels), so the text
+# keeps its size on the screen. The title is left out, since the web page states it above the figure, and the note
+# below the chart is shortened. The files end in _phone.
+# The places are named in larger letters.
+phone_width  <- 4.65
+phone_height <- 5.8
+phone_label_size <- 3.2
+phone_names <- c("Legacy West", "Frisco (The Star)", "CityLine, Richardson", "Westlake", "Love Field")
+phone_x_title <- "Share of the hexagon built in 2014, %"
+phone_y_title <- "Change in built surface, 2014-24, points"
 # Typefaces and ink of geospatialdiagnostics.com. The typefaces are fetched from Google Fonts on the first run.
 green <- "#2e7d4f"; gray <- "#a9b0ae"; ink <- "#101816"; ink_soft <- "#2e3131"
 font_add_google("EB Garamond", "garamond")
@@ -107,3 +116,39 @@ ggsave(file.path(out_folder, "surface_check_dallas.png"), chart, width = 7.4, he
 showtext_opts(dpi = 72)
 ggsave(file.path(out_folder, "surface_check_dallas.svg"), chart, width = 7.4, height = 7.2, device = grDevices::svg)
 cat("The chart is in", out_folder, "as surface_check_dallas.png and surface_check_dallas.svg\n")
+
+spots[, name_phone := ifelse(name %in% phone_names, name, "")]
+chart_phone <- ggplot(spots, aes(surface_start, surface_change)) +
+  geom_hline(yintercept = 0, color = ink, linewidth = 0.4) +
+  annotate("segment", x = min(spots$surface_start) - 1, xend = room_limit, y = line_room, yend = line_room, color = ink, linewidth = 0.35, linetype = "dashed") +
+  annotate("segment", x = room_limit, xend = max(spots$surface_start) + 1, y = line_built, yend = line_built, color = ink, linewidth = 0.35, linetype = "dashed") +
+  geom_vline(xintercept = room_limit, color = gray, linewidth = 0.35, linetype = "dotted") +
+  geom_point(aes(size = 0.8 * circle, color = room), alpha = 0.8) +
+  scale_size_identity() +
+  scale_color_manual(values = c("TRUE" = green, "FALSE" = gray), guide = "none") +
+  ggrepel::geom_text_repel(aes(label = name_phone, point.size = 0.8 * circle), size = phone_label_size, family = "inter", color = ink, seed = 1, max.overlaps = Inf,
+                           box.padding = 0.35, point.padding = 0.15, min.segment.length = 0.25, segment.color = gray, segment.size = 0.25) +
+  annotate("text", x = min(spots$surface_start) - 1, y = line_room + 0.35, label = paste0("Comparable places: +", sprintf("%.1f", line_room)),
+           hjust = 0, vjust = 0, size = 3.1, color = ink_soft, family = "inter") +
+  annotate("text", x = room_limit - 0.8, y = top + 1.6, label = "Room to build", hjust = 1, vjust = 0, size = 3.1, color = ink_soft, family = "inter", fontface = "italic") +
+  annotate("text", x = room_limit + 0.8, y = top + 1.6, label = "Mostly built", hjust = 0, vjust = 0, size = 3.1, color = ink_soft, family = "inter", fontface = "italic") +
+  scale_x_continuous(name = phone_x_title, expand = expansion(mult = c(0.04, 0.08))) +
+  scale_y_continuous(name = phone_y_title) +
+  labs(subtitle = paste(strwrap(gsub("\n", " ", chart_subtitle), 54), collapse = "\n"),
+       caption = paste0("Dallas-Fort Worth. Each circle is a hexagon of 2.2 square miles\nthat added at least ", format(big_gain, big.mark = ","), " jobs, 2014-24.\n",
+                        "Built surface is from Landsat satellite images\n(Annual NLCD, U.S. Geological Survey).\n",
+                        "Dashed lines: similar places without a job boom.\n",
+                        "Source: Geospatial Diagnostics. Data: Census Bureau; BLS; USGS.")) +
+  theme_minimal(base_size = 11, base_family = "inter") +
+  theme(panel.grid.minor = element_blank(), panel.grid.major = element_line(color = "#e3e5e3", linewidth = 0.3),
+        axis.text = element_text(color = ink_soft, size = 9.5), axis.title.x = element_text(color = ink_soft, size = 10, margin = margin(6, 0, 0, 0)),
+        axis.title.y = element_text(color = ink_soft, size = 10, margin = margin(0, 6, 0, 0)),
+        plot.subtitle = element_text(size = 10.5, color = ink_soft, lineheight = 1.1, margin = margin(0, 0, 8, 0)),
+        plot.title.position = "plot", plot.caption.position = "plot", plot.caption = element_text(hjust = 0, size = 8.5, color = ink_soft, lineheight = 1.15, margin = margin(8, 0, 0, 0)),
+        plot.background = element_rect(fill = "white", color = NA), plot.margin = margin(10, 12, 8, 10))
+phone_file <- file.path(out_folder, "surface_check_dallas")
+showtext_opts(dpi = 300)
+ggsave(paste0(phone_file, "_phone.png"), chart_phone, width = phone_width, height = phone_height, dpi = 300, bg = "white")
+showtext_opts(dpi = 72)
+ggsave(paste0(phone_file, "_phone.svg"), chart_phone, width = phone_width, height = phone_height, device = grDevices::svg, bg = "white")
+cat("The phone version is in the same folder as surface_check_dallas_phone.png and .svg\n")

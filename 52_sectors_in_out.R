@@ -40,6 +40,11 @@ chart_title_groups <- "Faster-growing metros led in every major industry"
 chart_subtitle_groups <- "Job growth by industry, 2014-24, % a year"
 chart_subtitle <- "Job growth by industry inside and outside established employment clusters, 2014-24, % a year"
 place_labels <- c("Rest of the metro area", "Established employment clusters")
+# The version for phone screens. The sheet is as wide as a phone shows it (4.65 inches is 335 pixels), so the text
+# keeps its size on the screen. The title is left out, since the web page states it above the figure, and the note
+# below the chart is shortened. The files end in _phone.
+# In the first chart the two groups of areas are drawn one above the other.
+phone_width <- 4.65
 sector_names <- c(CNS01 = "Agriculture", CNS02 = "Mining", CNS03 = "Utilities", CNS04 = "Construction", CNS05 = "Manufacturing",
                   CNS06 = "Wholesale trade", CNS07 = "Retail trade", CNS08 = "Transportation and warehousing", CNS09 = "Information",
                   CNS10 = "Finance and insurance", CNS11 = "Real estate", CNS12 = "Professional services",
@@ -216,3 +221,24 @@ print(new_clusters)
 fwrite(new_clusters, file.path(out_folder, "sectors_new_clusters.csv"))
 
 cat("The charts are in", out_folder, "as sectors_in_out and sectors_fast_slow, .png and .svg\n")
+
+phone_note <- paste0("Faster-growing metros are those above the median job growth\nof the ", sum(count$areas), " metro areas (", sprintf("%.1f", median_growth), "% a year).\n",
+                     "Industries with at least ", major_share, "% of all jobs, the largest on top.\n",
+                     "Source: Geospatial Diagnostics. Data: Census Bureau; BLS.")
+phone_theme <- theme(plot.caption = element_text(hjust = 0, size = 8.5, color = ink_soft, lineheight = 1.15, margin = margin(8, 0, 0, 0)), legend.margin = margin(0, 0, 4, 0))
+chart_phone <- chart + facet_wrap(~ group, ncol = 1) + guides(fill = guide_legend(nrow = 2)) +
+  labs(title = NULL, subtitle = "Job growth by industry inside and outside\nestablished clusters, 2014-24, % a year",
+       caption = paste0("Established clusters are dense areas with at least\n10,000 jobs that existed in 2011-12.\n", phone_note)) + phone_theme
+phone_file <- file.path(out_folder, "sectors_in_out")
+showtext_opts(dpi = 300)
+ggsave(paste0(phone_file, "_phone.png"), chart_phone, width = phone_width, height = 2.6 + 0.5 * length(sector_order), dpi = 300, bg = "white")
+showtext_opts(dpi = 72)
+ggsave(paste0(phone_file, "_phone.svg"), chart_phone, width = phone_width, height = 2.6 + 0.5 * length(sector_order), device = grDevices::svg, bg = "white")
+chart_groups_phone <- chart_groups + coord_cartesian(clip = "off") + guides(fill = guide_legend(nrow = 2)) +
+  labs(title = NULL, caption = phone_note) + phone_theme + theme(plot.margin = margin(12, 40, 8, 12))
+phone_file <- file.path(out_folder, "sectors_fast_slow")
+showtext_opts(dpi = 300)
+ggsave(paste0(phone_file, "_phone.png"), chart_groups_phone, width = phone_width, height = 2.4 + 0.27 * length(sector_order), dpi = 300, bg = "white")
+showtext_opts(dpi = 72)
+ggsave(paste0(phone_file, "_phone.svg"), chart_groups_phone, width = phone_width, height = 2.4 + 0.27 * length(sector_order), device = grDevices::svg, bg = "white")
+cat("The phone versions are in the same folder, with names that end in _phone\n")

@@ -31,6 +31,16 @@ y_title <- "Change in the established clusters' share of jobs, percentage points
 size_years <- c(2011, 2012)        # the circles are sized by the area's jobs, averaged over these years
 areas_not_drawn <- c("Las Vegas")  # left out of the chart because they stretch the scale. They are named in the note below it.
 label_size <- 2.5
+# The version for phone screens. The sheet is as wide as a phone shows it (4.65 inches is 335 pixels), so the text
+# keeps its size on the screen. The title is left out, since the web page states it above the figure, and the note
+# below the chart is shortened. The files end in _phone.
+# Only the largest areas are named, in larger letters.
+phone_width  <- 4.65
+phone_height <- 5.6
+phone_labels <- 12          # number of areas named, the largest by jobs
+phone_label_size <- 3.3
+phone_x_title <- "Metro job growth, 2014-24, % a year"
+phone_y_title <- "Change in clusters' share of jobs, points"
 # Labels placed by hand, where the automatic placement is poor. dx and dy move the label away from the center of
 # its circle, in the units of the two axes. hjust 0.5 centers the label on that position and hjust 0 starts it there.
 placed_by_hand <- data.frame(area  = c("Los Angeles", "Miami"),
@@ -114,3 +124,32 @@ ggsave(file.path(out_folder, "scatter_all_areas.png"), chart, width = 7.4, heigh
 showtext_opts(dpi = 72)
 ggsave(file.path(out_folder, "scatter_all_areas.svg"), chart, width = 7.4, height = 7.6, device = grDevices::svg)
 cat("The chart is in", out_folder, "as scatter_all_areas.png and scatter_all_areas.svg\n")
+
+drawn[, label_phone := ifelse(frank(-jobs_for_size) <= phone_labels, sub("-San Jose", "", area), "")]
+chart_phone <- ggplot(drawn, aes(total, share_change)) +
+  geom_hline(yintercept = 0, color = ink, linewidth = 0.4) +
+  geom_point(aes(size = 0.8 * circle), color = green, alpha = 0.75) +
+  scale_size_identity() +
+  ggrepel::geom_text_repel(aes(label = label_phone, point.size = 0.8 * circle), size = phone_label_size, family = "inter", color = ink, seed = 1, max.overlaps = Inf,
+                           box.padding = 0.35, point.padding = 0.15, min.segment.length = 0.25, segment.color = gray, segment.size = 0.25) +
+  annotate("text", x = x_right, y = 0.25, label = "Clusters gained share", hjust = 1, vjust = 0, size = 3.2, color = ink_soft, family = "inter", fontface = "italic") +
+  annotate("text", x = x_right, y = -0.25, label = "Clusters lost share", hjust = 1, vjust = 1, size = 3.2, color = ink_soft, family = "inter", fontface = "italic") +
+  scale_x_continuous(name = phone_x_title) +
+  scale_y_continuous(name = phone_y_title) +
+  labs(subtitle = paste(strwrap(chart_subtitle, 52), collapse = "\n"),
+       caption = paste0("The ", phone_labels, " largest of the ", nrow(drawn), " metro areas are named.\nThe size of a circle shows the area's jobs.\n",
+                        paste(reporting_change, collapse = " and "), " reflect a one-year change\nin where the records place a large number of jobs.\n",
+                        "Source: Geospatial Diagnostics. Data: Census Bureau; BLS.")) +
+  theme_minimal(base_size = 11, base_family = "inter") +
+  theme(panel.grid.minor = element_blank(), panel.grid.major = element_line(color = "#e3e5e3", linewidth = 0.3),
+        axis.text = element_text(color = ink_soft, size = 9.5), axis.title.x = element_text(color = ink_soft, size = 10, margin = margin(6, 0, 0, 0)),
+        axis.title.y = element_text(color = ink_soft, size = 10, margin = margin(0, 6, 0, 0)),
+        plot.subtitle = element_text(size = 10.5, color = ink_soft, lineheight = 1.1, margin = margin(0, 0, 8, 0)),
+        plot.title.position = "plot", plot.caption.position = "plot", plot.caption = element_text(hjust = 0, size = 8.5, color = ink_soft, lineheight = 1.15, margin = margin(8, 0, 0, 0)),
+        plot.background = element_rect(fill = "white", color = NA), plot.margin = margin(10, 12, 8, 10))
+phone_file <- file.path(out_folder, "scatter_all_areas")
+showtext_opts(dpi = 300)
+ggsave(paste0(phone_file, "_phone.png"), chart_phone, width = phone_width, height = phone_height, dpi = 300, bg = "white")
+showtext_opts(dpi = 72)
+ggsave(paste0(phone_file, "_phone.svg"), chart_phone, width = phone_width, height = phone_height, device = grDevices::svg, bg = "white")
+cat("The phone version is in the same folder as scatter_all_areas_phone.png and .svg\n")

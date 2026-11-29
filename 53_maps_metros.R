@@ -44,6 +44,14 @@ figure_title    <- "Dallas grew outward while Chicago grew at its center"
 figure_subtitle <- "Jobs added, 2014-24. Each hexagon covers about 2 square miles and each map is 50 miles across."
 figure_source   <- "Source: Geospatial Diagnostics. Data: Census Bureau (LODES, TIGER/Line); Bureau of Labor Statistics (QCEW)."
 place_size  <- 2.5       # size of the place names
+# The version for phone screens. The sheet is as wide as a phone shows it (4.65 inches is 335 pixels), so the text
+# keeps its size on the screen. The title is left out, since the web page states it above the figure, and the note
+# below the chart is shortened. The files end in _phone.
+# The two maps are drawn one above the other, with larger place names.
+phone_width  <- 4.65
+phone_height <- 10.7
+phone_place_size <- 3.3
+phone_subtitle <- "Jobs added, 2014-24. Each hexagon covers about\n2 square miles and each map is 50 miles across."
 place_below <- 0.022     # each name is written this far below its place, in degrees of latitude
 largest_printed <- 8     # number of hexagons with the largest gains that are printed for each area
 
@@ -78,7 +86,7 @@ read_zip <- function(zip) {
   st_read(list.files(folder, pattern = "\\.shp$", full.names = TRUE)[1], quiet = TRUE)
 }
 
-draw_panel <- function(p, with_firm_name) {
+draw_panel <- function(p, with_firm_name, name_size = place_size) {
   box <- c(xmin = p$lon - half_miles / (69.17 * cos(p$lat * pi / 180)), xmax = p$lon + half_miles / (69.17 * cos(p$lat * pi / 180)),
            ymin = p$lat - half_miles / 69, ymax = p$lat + half_miles / 69)
   frame <- st_as_sfc(st_bbox(box, crs = 4269))
@@ -142,7 +150,7 @@ draw_panel <- function(p, with_firm_name) {
   map <- map +
     geom_sf(data = roads, color = ink, linewidth = 0.22, alpha = 0.35) +
     geom_sf(data = county_lines, color = ink_soft, linewidth = 0.25, linetype = "longdash") +
-    geom_label(data = names_drawn, aes(lon + dx, lat + dy - place_below, label = name, hjust = hjust), vjust = 1, size = place_size, color = ink, fill = "white", alpha = 0.75,
+    geom_label(data = names_drawn, aes(lon + dx, lat + dy - place_below, label = name, hjust = hjust), vjust = 1, size = name_size, color = ink, fill = "white", alpha = 0.75,
                family = "inter", fontface = "bold", label.size = 0, label.padding = unit(0.06, "lines")) +
     annotate("label", x = box["xmin"] + 0.015, y = box["ymax"] - 0.012, label = p$title, hjust = 0, vjust = 1, family = "inter", fontface = "bold",
              size = 4.2, color = ink, fill = "white", label.size = 0, label.padding = unit(0.3, "lines"))
@@ -177,3 +185,20 @@ ggsave(file.path(out, "metros_jobs_map.png"), figure, width = figure_width, heig
 showtext_opts(dpi = 72)
 ggsave(file.path(out, "metros_jobs_map.svg"), figure, width = figure_width, height = figure_height, device = grDevices::svg, bg = "white")
 cat("\nThe figure is in", out, "as metros_jobs_map.png and metros_jobs_map.svg\n")
+
+maps_phone <- lapply(seq_along(panels), function(i) draw_panel(panels[[i]], with_firm_name = i == length(panels), name_size = phone_place_size))
+figure_phone <- wrap_plots(maps_phone, ncol = 1, guides = "collect") +
+  plot_annotation(subtitle = phone_subtitle,
+                  caption = paste0("Small change is a gain or loss of fewer than ", format(loss_min, big.mark = ","), " jobs.\n",
+                                   "Dashed lines are county boundaries. Solid lines are highways.\n",
+                                   "Source: Geospatial Diagnostics. Data: Census Bureau; BLS."),
+                  theme = theme(plot.subtitle = element_text(family = "inter", size = 10.5, color = ink_soft, lineheight = 1.1, margin = margin(0, 0, 4, 0)),
+                                plot.caption = element_text(family = "inter", hjust = 0, size = 8.5, color = ink_soft, lineheight = 1.15, margin = margin(6, 0, 0, 0)),
+                                plot.background = element_rect(fill = "white", color = NA), plot.margin = margin(10, 8, 8, 8))) &
+  theme(legend.position = "top", legend.justification = "left") & guides(fill = guide_legend(nrow = 2, byrow = TRUE))
+phone_file <- file.path(out, "metros_jobs_map")
+showtext_opts(dpi = 300)
+ggsave(paste0(phone_file, "_phone.png"), figure_phone, width = phone_width, height = phone_height, dpi = 300, bg = "white")
+showtext_opts(dpi = 72)
+ggsave(paste0(phone_file, "_phone.svg"), figure_phone, width = phone_width, height = phone_height, device = grDevices::svg, bg = "white")
+cat("The phone version is in the same folder as metros_jobs_map_phone.png and .svg\n")

@@ -28,6 +28,13 @@ first_year <- 2014
 last_year  <- 2024
 per_year   <- TRUE      # TRUE: compound growth in percent a year. FALSE: percent over the whole period.
 chart_title <- "Job booms are happening outside\nthe established employment clusters"
+# The version for phone screens. The sheet is as wide as a phone shows it (4.65 inches is 335 pixels), so the text
+# keeps its size on the screen. The title is left out, since the web page states it above the figure, and the note
+# below the chart is shortened. The files end in _phone.
+phone_width   <- 4.65
+phone_caption <- paste0("Clusters are dense areas with at least 10,000 jobs.\nEstablished clusters are those of 2011-12.\n",
+                        "New York and Atlanta reflect a one-year change\nin where the records place a large number of jobs.\n",
+                        "Source: Geospatial Diagnostics. Data: Census Bureau; BLS.")
 # Typefaces and ink of geospatialdiagnostics.com: EB Garamond for titles and Inter for everything else.
 # Growth is drawn in green, the comparison series in gray. The typefaces are fetched from Google Fonts on the first run.
 green <- "#2e7d4f"; gray <- "#a9b0ae"; ink <- "#101816"; ink_soft <- "#2e3131"
@@ -88,3 +95,12 @@ ggsave(paste0(chart_file, ".png"), chart, width = 6.4, height = 2.2 + 0.31 * nro
 showtext_opts(dpi = 72)
 ggsave(paste0(chart_file, ".svg"), chart, width = 6.4, height = 2.2 + 0.31 * nrow(table), device = grDevices::svg)
 cat("\nThe chart is", paste0(chart_file, ".png"), "and .svg\n")
+
+chart_phone <- chart + labs(title = NULL, caption = phone_caption) + guides(fill = guide_legend(nrow = 2)) +
+  theme(legend.margin = margin(0, 0, 8, 0), plot.caption = element_text(hjust = 0, size = 8.5, color = ink_soft, lineheight = 1.15, margin = margin(8, 0, 0, 0)))
+phone_height <- 2.3 + 0.27 * nrow(table)
+showtext_opts(dpi = 300)
+ggsave(paste0(chart_file, "_phone.png"), chart_phone, width = phone_width, height = phone_height, dpi = 300, bg = "white")
+showtext_opts(dpi = 72)
+ggsave(paste0(chart_file, "_phone.svg"), chart_phone, width = phone_width, height = phone_height, device = grDevices::svg, bg = "white")
+cat("The phone version is", paste0(chart_file, "_phone.png"), "and .svg\n")

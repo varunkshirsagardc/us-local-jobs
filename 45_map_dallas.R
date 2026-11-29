@@ -38,7 +38,7 @@ water_color <- "#bcd9ea"
 firm_name  <- "Geospatial Diagnostics LLC"   # written inside the map, in the lower right corner
 firm_size  <- 3.8
 firm_color <- "#101816"
-map_title    <- "Can a metro boom while\nits downtown lags?"
+map_title    <- "The northern suburbs of Dallas boomed\nwhile its downtown lagged"
 map_subtitle <- "Jobs added in Dallas-Fort Worth, 2014-24. Each hexagon covers 2.2 square miles."
 map_source   <- "Source: Geospatial Diagnostics. Data: Census Bureau (LODES, TIGER/Line); Bureau of Labor Statistics (QCEW)."
 # Place names. lon and lat give the place. Each name is written below its place, moved by dx and dy (in degrees),
@@ -141,21 +141,21 @@ ggsave(file.path(out, "dallas_jobs_map.png"), map, width = 7.4, height = 7.9, dp
 showtext_opts(dpi = 72)
 ggsave(file.path(out, "dallas_jobs_map.svg"), map, width = 7.4, height = 7.9, device = grDevices::svg)
 cat("The map is in", out, "as dallas_jobs_map.png and dallas_jobs_map.svg\n")
-# A second version for phone screens. The same map is saved on a smaller sheet, which makes every piece of text
-# larger in proportion (phone_scale). The legend takes two rows and the subtitle and caption get more line breaks,
-# so that they still fit. The files end in _phone.
-phone_scale <- 1.4
+# A second version for phone screens. The sheet is as wide as a phone shows it (4.65 inches is 335 pixels), so the text
+# keeps its size on the screen. The title is left out, since the web page states it above the figure, and the note
+# below the chart is shortened. The files end in _phone.
+# The legend takes two rows.
+phone_width  <- 4.65
+phone_height <- 5.3
 phone_caption <- paste0("Small change is a gain or loss of fewer than ", format(loss_min, big.mark = ","), " jobs.\n",
-                        "White areas had no jobs in ", first_year, " and gained fewer than ", format(breaks[1], big.mark = ","), ".\n",
-                        "Dashed lines are county boundaries. Solid lines are highways.\nBlue areas are lakes and rivers.\n",
-                        "Source: Geospatial Diagnostics. Data: Census Bureau (LODES, TIGER/Line);\nBureau of Labor Statistics (QCEW).")
+                        "Dashed lines are county boundaries. Solid lines are highways.\n",
+                        "Source: Geospatial Diagnostics. Data: Census Bureau; BLS.")
 map_phone <- map + guides(fill = guide_legend(nrow = 2, byrow = TRUE)) +
-  labs(subtitle = sub("\\. ", ".\n", map_subtitle), caption = phone_caption)
-phone_width  <- 7.4 / phone_scale
-phone_height <- 7.9 / phone_scale + 0.95
+  labs(title = NULL, subtitle = sub("\\. ", ".\n", map_subtitle), caption = phone_caption) +
+  theme(plot.caption = element_text(hjust = 0, size = 8.5, color = ink_soft, lineheight = 1.15, margin = margin(8, 0, 0, 0)))
+phone_file <- file.path(out, "dallas_jobs_map")
 showtext_opts(dpi = 300)
-ggsave(file.path(out, "dallas_jobs_map_phone.png"), map_phone, width = phone_width, height = phone_height, dpi = 300)
+ggsave(paste0(phone_file, "_phone.png"), map_phone, width = phone_width, height = phone_height, dpi = 300, bg = "white")
 showtext_opts(dpi = 72)
-ggsave(file.path(out, "dallas_jobs_map_phone.svg"), map_phone, width = phone_width, height = phone_height, device = grDevices::svg)
+ggsave(paste0(phone_file, "_phone.svg"), map_phone, width = phone_width, height = phone_height, device = grDevices::svg, bg = "white")
 cat("The phone version is in the same folder as dallas_jobs_map_phone.png and dallas_jobs_map_phone.svg\n")
-

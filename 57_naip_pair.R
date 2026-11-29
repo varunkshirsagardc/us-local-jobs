@@ -9,6 +9,8 @@
 #   naip_pair_<place>.svg   the two photographs with the outline and the two years only, for a web page.
 #                           The photographs inside it are stored as JPEG, which keeps the file small.
 #   naip_<place>_<year>.png and .jpg, one for each of the two years
+#   naip_pair_<place>_phone.svg   for phone screens: one photograph above the other
+#   naip_share_<place>.png        1,200 by 630 pixels, for the picture shown when a link to the web page is shared
 
 source("common.R")
 need_packages(c("sf", "terra", "h3jsr", "rstac", "base64enc"))
@@ -26,6 +28,8 @@ outline_color <- "#ffd400"
 credit_lines <- c("Source: Geospatial Diagnostics. Data: National Agriculture Imagery Program (NAIP), U.S. Department of Agriculture.",
                   "The outline is the hexagon of the jobs map, 2.2 square miles.")
 firm_name <- "Geospatial Diagnostics LLC"   # written inside the later photograph, in the lower right corner
+# The version for phone screens has the two photographs one above the other, with larger lettering and these lines below
+phone_credit_lines <- c("Source: Geospatial Diagnostics.", "Data: NAIP, U.S. Department of Agriculture.", "The outline is one hexagon of the jobs map.")
 jpeg_quality <- 82                  # quality of the photographs inside the .svg file, from 1 to 100
 svg_width <- 1200                   # width of each photograph inside the .svg file, in pixels. A photograph with more pixels is thinned to about this.
 out_folder <- file.path(derived, "summary_hex", "maps_note")
@@ -109,7 +113,7 @@ dev.off()
 # the years and the credit line as text, so they stay sharp at any size. The title belongs on the web page itself.
 label_band <- 110
 gap <- 30
-panel <- function(p, yr, x_offset) {
+panel <- function(p, yr, x_offset, y_offset = 0, outline_width = 4) {
   thin <- ceiling(ncol(p) / svg_width)
   small <- if (thin > 1) terra::aggregate(p, thin) else p
   jpg <- file.path(out_folder, paste0("naip_", place, "_", yr, ".jpg"))
@@ -119,11 +123,11 @@ panel <- function(p, yr, x_offset) {
   e <- terra::ext(small)
   xy <- terra::crds(terra::project(terra::vect(outline), terra::crs(small)))
   px <- x_offset + (xy[, 1] - e[1]) / (e[2] - e[1]) * w
-  py <- label_band + (e[4] - xy[, 2]) / (e[4] - e[3]) * h
+  py <- y_offset + label_band + (e[4] - xy[, 2]) / (e[4] - e[3]) * h
   list(w = w, h = h, text = c(
-    sprintf('<text x="%.0f" y="%.0f" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700" fill="#101816">%d</text>', x_offset, label_band - 30, yr),
-    sprintf('<image x="%.0f" y="%d" width="%d" height="%d" href="data:image/jpeg;base64,%s"/>', x_offset, label_band, w, h, base64enc::base64encode(jpg)),
-    sprintf('<polygon points="%s" fill="none" stroke="%s" stroke-width="4"/>', paste(sprintf("%.1f,%.1f", px, py), collapse = " "), outline_color)))
+    sprintf('<text x="%.0f" y="%.0f" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700" fill="#101816">%d</text>', x_offset, y_offset + label_band - 30, yr),
+    sprintf('<image x="%.0f" y="%.0f" width="%d" height="%d" href="data:image/jpeg;base64,%s"/>', x_offset, y_offset + label_band, w, h, base64enc::base64encode(jpg)),
+    sprintf('<polygon points="%s" fill="none" stroke="%s" stroke-width="%d"/>', paste(sprintf("%.1f,%.1f", px, py), collapse = " "), outline_color, outline_width)))
 }
 left  <- panel(pictures[[1]], first, 0)
 right <- panel(pictures[[2]], last, left$w + gap)
@@ -139,3 +143,37 @@ writeLines(c(sprintf('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d
              sprintf('<title>Aerial photographs of %s in %d and %d</title>', place_name, first, last),
              left$text, right$text, credit_text, "</svg>"), svg_file)
 cat("Wrote", file.path(out_folder, paste0("naip_pair_", place, ".png")), "and", svg_file, "(", round(file.size(svg_file) / 1e6, 1), "MB )\n")
+
+# The version for phone screens: one photograph above the other
+upper <- panel(pictures[[1]], first, 0, 0, outline_width = 7L)
+lower <- panel(pictures[[2]], last, 0, label_band + upper$h + gap, outline_width = 7L)
+phone_bottom <- 2 * label_band + upper$h + gap + lower$h
+phone_text <- c(sprintf('<text x="0" y="%.0f" font-family="Inter, Arial, sans-serif" font-size="44" fill="#2e3131">%s</text>', phone_bottom + c(64, 124, 184), phone_credit_lines),
+                sprintf('<rect x="%d" y="%.0f" width="640" height="84" fill="#ffffff" fill-opacity="0.88"/>', svg_width - 664, phone_bottom - 108),
+                sprintf('<text x="%d" y="%.0f" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="700" fill="#101816">%s</text>',
+                        svg_width - 44, phone_bottom - 50, firm_name))
+phone_file <- file.path(out_folder, paste0("naip_pair_", place, "_phone.svg"))
+writeLines(c(sprintf('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %.0f">', svg_width, phone_bottom + 220),
+             sprintf('<title>Aerial photographs of %s in %d and %d</title>', place_name, first, last),
+             upper$text, lower$text, phone_text, "</svg>"), phone_file)
+cat("Wrote", phone_file, "\n")
+
+# The picture for shared links: the two photographs side by side, each cut to 600 by 630 pixels around its middle
+share_file <- file.path(out_folder, paste0("naip_share_", place, ".png"))
+png(share_file, width = 1200, height = 630)
+par(mfrow = c(1, 2), mar = c(0, 0, 0, 0), oma = c(0, 0, 0, 0))
+for (i in 1:2) {
+  p <- pictures[[i]]
+  e <- as.vector(terra::ext(p)); wide <- e[2] - e[1]; high <- e[4] - e[3]
+  shape <- 600 / 630
+  cut_to <- if (wide / high > shape) terra::ext(mean(e[1:2]) - high * shape / 2, mean(e[1:2]) + high * shape / 2, e[3], e[4])
+            else terra::ext(e[1], e[2], mean(e[3:4]) - wide / shape / 2, mean(e[3:4]) + wide / shape / 2)
+  part <- terra::crop(p, cut_to)
+  terra::plotRGB(part, r = 1, g = 2, b = 3, mar = 0)
+  terra::lines(terra::project(terra::vect(outline), terra::crs(part)), col = outline_color, lwd = 3)
+  k <- as.vector(terra::ext(part)); w <- k[2] - k[1]; h <- k[4] - k[3]
+  rect(k[1] + 0.03 * w, k[4] - 0.14 * h, k[1] + 0.27 * w, k[4] - 0.03 * h, col = adjustcolor("white", 0.88), border = NA)
+  text(k[1] + 0.15 * w, k[4] - 0.085 * h, c(first, last)[i], font = 2, cex = 3.2, col = "#101816")
+}
+dev.off()
+cat("Wrote", share_file, "\n")
