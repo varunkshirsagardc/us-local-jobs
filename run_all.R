@@ -18,6 +18,7 @@ run_steps <- c("01_download.R",           # LODES workplace files, crosswalks, c
                "52_sectors_in_out.R",     # two charts: job growth by industry, by group of areas and inside and outside the clusters
                "45_map_dallas.R",         # map of Dallas-Fort Worth
                "53_maps_metros.R",        # two maps to one scale: Dallas-Fort Worth and Chicago
+               "59_artifact_chart.R",     # chart: the strongest growth spots of Dallas-Fort Worth before and after the address check
                "55_readme_numbers.R",     # prints every figure quoted in README.md
                "56_surface_check_dallas.R", # Dallas-Fort Worth: jobs added against built surface from satellite images (downloads about 2 GB)
                "58_surface_chart.R",      # chart of that check

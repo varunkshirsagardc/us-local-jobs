@@ -14,6 +14,7 @@
 #   data/derived/summary_hex/maps_note/sectors_in_out.csv and sectors_in_out_areas.csv, written by 52_sectors_in_out.R
 #   data/derived/areas/<area>/centers_hex/cells_screened.csv and cbd.csv, for the distance from downtown
 #   data/raw/qcew/<year>_annual_by_area.zip, for the jobs of the whole country
+#   data/derived/summary_hex/maps_note/artifact_spots.csv, written by 59_artifact_chart.R
 # Output: data/derived/summary_hex/readme_numbers.txt
 
 source("common.R")
@@ -35,6 +36,10 @@ reporting_change <- data.frame(area = c("New York", "Atlanta"), from = c(2015, 2
 # The center is the jobs-weighted midpoint of the central business district found by 17_hex_centers.R (cbd.csv, start period).
 band_areas <- c(dallas = "Dallas-Fort Worth", chicago = "Chicago")
 band_miles <- c(0, 3, 10, 25)
+# Figures quoted on the website for one area and one of its hexagons, named by a point inside it
+site_area <- c(dallas = "Dallas-Fort Worth")
+site_hexagon <- c(name = "Legacy West", lon = "-96.834", lat = "33.081")
+site_hex_res <- 7
 
 lines_out <- character(0)
 say <- function(...) { text <- paste0(...); cat(text, "\n", sep = ""); lines_out <<- c(lines_out, text) }
@@ -206,6 +211,31 @@ for (short in names(band_areas)) {
   say(band_areas[short], ": ", paste0(labels, " ", sprintf("%+.1f", 100 * (end / start - 1)), collapse = "; "),
       ". Center at ", sprintf("%.3f", cbd$lat[1]), ", ", sprintf("%.3f", cbd$lon[1]))
 }
+
+# 8. Figures quoted on the website for one area
+say("")
+say("8. ", site_area, " ON THE WEBSITE, after the address check")
+d <- checked[area == site_area]
+if (nrow(d) == 1) {
+  jobs_start <- d$centers_start + d$rest_start
+  jobs_end   <- d$centers_end + d$rest_end
+  say("Jobs: ", format(round(jobs_start), big.mark = ","), " in ", first_year, " and ", format(round(jobs_end), big.mark = ","), " in ", last_year,
+      ". Added: ", format(round(jobs_end - jobs_start), big.mark = ","), ", an increase of ", sprintf("%.1f", 100 * (jobs_end / jobs_start - 1)), " percent")
+} else say("Not found.")
+site_cells <- file.path(derived, "areas", names(site_area), "centers_hex", "cells_screened.csv")
+if (file.exists(site_cells)) {
+  cells <- fread(site_cells)
+  point <- sf::st_sfc(sf::st_point(as.numeric(site_hexagon[c("lon", "lat")])), crs = 4326)
+  inside <- h3jsr::get_parent(cells$cell, res = site_hex_res) == h3jsr::point_to_cell(point, res = site_hex_res)
+  start <- sum(cells[[paste0("jobs_", first_year)]][inside]); end <- sum(cells[[paste0("jobs_", last_year)]][inside])
+  say("The hexagon at ", site_hexagon["name"], ": ", format(round(start), big.mark = ","), " jobs in ", first_year, ", ", format(round(end - start), big.mark = ","), " added by ", last_year)
+}
+spots_file <- file.path(derived, "summary_hex", "maps_note", "artifact_spots.csv")
+if (file.exists(spots_file)) {
+  spots <- fread(spots_file)
+  say("Of the ", nrow(spots), " hexagons with the largest gains as published, those whose gain falls by more than half after the address check: ",
+      sum(spots$artifact), " (", names_of(spots[artifact == TRUE]$name), ")")
+} else say("The growth spots before and after the address check: not available. Run 59_artifact_chart.R.")
 
 out_file <- file.path(derived, "summary_hex", "readme_numbers.txt")
 writeLines(lines_out, out_file)
