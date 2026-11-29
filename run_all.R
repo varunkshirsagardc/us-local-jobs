@@ -27,4 +27,17 @@ for (run_step in seq_along(run_steps)) {
   cat("\n\n########## [", run_step, "] ", run_steps[run_step], " ##########\n", sep = "")
   source(run_steps[run_step])
 }
+
+# Files that could not be downloaded, from the lists written during the run. Some LODES files do not exist
+# (a state without data for a year), so a short list here is expected. Any other file should be fetched again.
+manifests <- list.files(file.path("data", "raw"), pattern = "^download_manifest.*\\.csv$", full.names = TRUE)
+failed <- unlist(lapply(manifests, function(f) { m <- read.csv(f); m$url[m$status == "FAILED"] }))
+if (length(failed) > 0) {
+  cat("\nFiles that could not be downloaded (", length(failed), "):\n", sep = "")
+  cat(paste0("   ", failed), sep = "\n")
+}
+
+# The versions of R and of the packages used, for anyone who repeats the run
+writeLines(capture.output(sessionInfo()), file.path("data", "derived", "summary_hex", "session_info.txt"))
 cat("\nAll steps finished. The figures are in data/derived/summary_hex/maps_note\n")
+cat("The versions of R and of the packages are in data/derived/summary_hex/session_info.txt\n")

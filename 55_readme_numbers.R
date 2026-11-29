@@ -12,10 +12,12 @@
 #   data/derived/summary_hex/center_robustness_summary.csv      written by 49_center_robustness.R
 #   data/derived/summary_hex/maps_note/scatter_all_areas.csv    written by 50_scatter_all_areas.R
 #   data/derived/summary_hex/maps_note/sectors_in_out.csv and sectors_in_out_areas.csv, written by 52_sectors_in_out.R
+#   data/derived/areas/<area>/centers_hex/cells_screened.csv and cbd.csv, for the distance from downtown
+#   data/raw/qcew/<year>_annual_by_area.zip, for the jobs of the whole country
 # Output: data/derived/summary_hex/readme_numbers.txt
 
 source("common.R")
-need_packages("data.table")
+need_packages(c("data.table", "sf", "h3jsr"))
 library(data.table)
 
 first_year  <- 2014
@@ -28,6 +30,11 @@ major_share <- 2                                 # a major industry has at least
 # moved_out is the number of jobs that left the clusters for the rest of the area on paper, where the blocks are known.
 # In Atlanta a block at the airport lost about 35,000 jobs in 2018, and 22,471 of them appeared in a block outside the clusters.
 reporting_change <- data.frame(area = c("New York", "Atlanta"), from = c(2015, 2018), moved_out = c(NA, 22471))
+
+# Distance from downtown: the areas reported and the limits of the bands, in miles from the center of the area.
+# The center is the jobs-weighted midpoint of the central business district found by 17_hex_centers.R (cbd.csv, start period).
+band_areas <- c(dallas = "Dallas-Fort Worth", chicago = "Chicago")
+band_miles <- c(0, 3, 10, 25)
 
 lines_out <- character(0)
 say <- function(...) { text <- paste0(...); cat(text, "\n", sep = ""); lines_out <<- c(lines_out, text) }
@@ -157,6 +164,47 @@ if (file.exists(places_file) && file.exists(scatter_file)) {
   p[, `:=`(of_jobs = 100 * start / sum(start), of_added = 100 * (end - start) / sum(end - start)), by = fast]
   say("Percent of the jobs of ", first_year, " and of the jobs added, by kind of place")
   for (i in seq_len(nrow(p))) say(sprintf("   %-14s %-12s %5.1f  %5.1f", ifelse(p$fast[i], "Faster-growing", "Slower-growing"), p$place[i], p$of_jobs[i], p$of_added[i]))
+}
+
+# 6. The share of the nation's jobs held by the areas
+us_jobs <- function(yr) {
+  zip <- file.path(raw, "qcew", sprintf("%d_annual_by_area.zip", yr))
+  if (!file.exists(zip)) return(NA)
+  inside <- unzip(zip, list = TRUE)$Name
+  pick <- inside[grepl("US000", inside)][1]
+  unzip(zip, files = pick, exdir = tempdir())
+  d <- fread(file.path(tempdir(), pick), select = c("own_code", "agglvl_code", "annual_avg_emplvl"))
+  as.numeric(d[agglvl_code == 10 & own_code == 0]$annual_avg_emplvl[1])
+}
+say("")
+say("6. THE AREAS IN THE COUNTRY, after the address check")
+say("Official metro areas in config/metros.csv: ", length(unique(read_metros()$cbsa)), ". Areas: ", nrow(checked))
+for (yr in c(first_year, last_year)) {
+  jobs_areas <- if (yr == first_year) sum(checked$centers_start + checked$rest_start) else sum(checked$centers_end + checked$rest_end)
+  say(yr, ": jobs in the areas ", format(round(jobs_areas), big.mark = ","), "; jobs in the country (QCEW) ", format(us_jobs(yr), big.mark = ","),
+      "; share ", sprintf("%.1f", 100 * jobs_areas / us_jobs(yr)), "%")
+}
+
+# 7. Job growth by distance from downtown
+miles_between <- function(lat1, lon1, lat2, lon2) {
+  r <- pi / 180
+  3958.8 * 2 * asin(sqrt(sin((lat2 - lat1) * r / 2)^2 + cos(lat1 * r) * cos(lat2 * r) * sin((lon2 - lon1) * r / 2)^2))
+}
+say("")
+say("7. DISTANCE FROM DOWNTOWN, after the address check. Change in jobs, ", first_year, " to ", last_year, ", in percent")
+for (short in names(band_areas)) {
+  cells_file <- file.path(derived, "areas", short, "centers_hex", "cells_screened.csv")
+  cbd_file   <- file.path(derived, "areas", short, "centers_hex", "cbd.csv")
+  if (!file.exists(cells_file) || !file.exists(cbd_file)) { say(band_areas[short], ": not found"); next }
+  cells <- fread(cells_file)
+  cbd <- fread(cbd_file)[period == "start"]
+  where <- sf::st_coordinates(h3jsr::cell_to_point(cells$cell))
+  band <- cut(miles_between(cbd$lat[1], cbd$lon[1], where[, 2], where[, 1]), band_miles, right = FALSE)
+  start <- tapply(cells[[paste0("jobs_", first_year)]], band, sum)
+  end   <- tapply(cells[[paste0("jobs_", last_year)]], band, sum)
+  labels <- paste0(head(band_miles, -1), " to ", band_miles[-1], " miles")
+  say(band_areas[short], ": ", paste0(labels, " ", sprintf("%+.1f", 100 * (end / start - 1)), collapse = "; "),
+      ". Center at ", sprintf("%.3f", cbd$lat[1]), ", ", sprintf("%.3f", cbd$lon[1]))
 }
 
 out_file <- file.path(derived, "summary_hex", "readme_numbers.txt")
